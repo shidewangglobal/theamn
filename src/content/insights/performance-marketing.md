@@ -8,8 +8,8 @@ description: >-
 publishDate: 2026-12-14
 section: Growing brands
 category: Insights
-coverImage: /images/home/focus-hospitality.jpg
-coverAlt: A resort pool and open-air dining terrace lit at dusk under a dark blue sky
+coverImage: /images/home/performance-marketing-billboards.jpg
+coverAlt: Large digital advertising screens above Piccadilly Circus in London, with the Eros statue in the foreground under an overcast sky
 seoTitle: Performance Marketing Makes Every Dollar Prove Itself | The AMN
 seoDescription: >-
   Performance marketing makes every dollar prove itself. See where hotel budgets

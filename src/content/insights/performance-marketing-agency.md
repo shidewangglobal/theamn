@@ -8,23 +8,22 @@ description: >-
 publishDate: 2026-12-14
 section: Growing brands
 category: Insights
-coverImage: /images/hero-cover.jpeg
-coverAlt: Abstract blur of orange, purple and dark blue light
+coverImage: /images/home/performance-marketing-agency-desk.jpg
+coverAlt: A laptop showing a plan on screen beside a window that looks out on bare trees and a park in grey light
 seoTitle: Choose a Performance Marketing Agency That Earns Its Fee | The AMN
 seoDescription: >-
   Hiring a performance marketing agency? Learn how pay models shape results and
   which questions to settle before you sign.
 featured: false
 draft: false
-closingTitle: The agreement behind the work
+closingTitle: Who gains when the hotel does
 closing: >-
-  Choosing a performance marketing agency is ultimately a decision about the
-  kind of commercial relationship a hotel wants to build. Channel expertise and
-  campaign results matter, yet the agreement behind the work determines how both
-  sides define success, share responsibility and make decisions when conditions
-  change. A good agency should be able to explain its approach before the
-  contract is signed, and give the hotel a clear way to evaluate the value it
-  receives throughout the partnership.
+  A good agency should be able to explain, before the contract is signed, what
+  it gains when advertising spend rises and what it gains when the hotel's
+  revenue does. The agreement behind the work decides how both sides define
+  success, share responsibility and make decisions when conditions change. The
+  AMN works with selected brands on that commercial system, bringing media and
+  expertise together through a partnership that shares the revenue created.
 faqs:
   - question: How long should the first contract with a performance marketing agency run?
     answer: >-
@@ -47,6 +46,19 @@ faqs:
       team takes over. If an agency prefers to work through its own accounts,
       ask how campaign history, tracking information and audience data will be
       transferred when the contract concludes.
+  - question: Is a fee based on a percentage of advertising spend a bad idea?
+    answer: >-
+      Not necessarily. It is common in paid media and straightforward to
+      calculate, and it can work well when extra investment is producing
+      meaningful returns. The hotel should still ask how the agency decides
+      when additional spend is justified, particularly when occupancy is
+      already strong.
+  - question: What is a baseline and why does it matter?
+    answer: >-
+      A baseline is the starting point agreed before work begins, using
+      historical data such as direct bookings, revenue and enquiry volumes.
+      Without it, the hotel and the agency have no shared way to tell what the
+      campaigns changed from what would have happened anyway.
 ---
 
 A hotel owner reviewing proposals from several performance marketing agencies will often find familiar promises: more direct bookings, lower acquisition costs and better returns from advertising. Most proposals will also include a similar selection of channels, reporting dashboards and campaign plans. On paper, the agencies may look remarkably alike. The differences become clearer when you look at how each one gets paid, what it considers a successful result and how much control the hotel retains over its own marketing data.

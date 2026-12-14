@@ -8,8 +8,8 @@ description: >-
 publishDate: 2026-12-14
 section: Growing brands
 category: Insights
-coverImage: /images/hero-cover.jpeg
-coverAlt: Abstract blur of orange, purple and dark blue light
+coverImage: /images/home/performance-marketing-services-resort.jpg
+coverAlt: A tiered resort building with green terraced roofs rising behind palm trees and a turquoise pool
 seoTitle: Performance Marketing Services and What Each Should Deliver | The AMN
 seoDescription: >-
   From paid search to affiliate and CRO, here is what performance marketing

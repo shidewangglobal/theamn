@@ -99,3 +99,5 @@ The decision becomes clearer when the hotel defines the business challenge befor
 Hotels can also combine models. An internal marketing manager might own strategy and data while an independent specialist manages paid media. A growth partner could support expansion into a new market while the hotel's existing team continues managing established channels. The responsibilities of each service are explored in [performance marketing services and what each should deliver](/insights/performance-marketing-services).
 
 These arrangements can bring together complementary strengths, provided someone remains accountable for the overall commercial result. When each provider reports only on its own channel, individual performance can look healthy while total bookings remain unchanged. The hotel's commercial lead should therefore oversee the combined results against agreed measures.
+
+For a closer look at evaluating providers before signing, see [what sets the best performance marketing agencies apart](/insights/best-performance-marketing-agencies).

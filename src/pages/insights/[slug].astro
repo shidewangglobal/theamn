@@ -197,6 +197,16 @@ const jsonLd = {
 
       <div class="insight-article__body mt-8 lg:mt-10">
         <div class="insight-main min-w-0">
+          <div class="insight-toc-mobile lg:hidden" data-insight-toc-mobile hidden>
+            <button type="button" class="insight-toc-mobile__btn" data-insight-toc-toggle aria-expanded="false" aria-controls="insight-toc-mobile-panel">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01" /></svg>
+              <span>Table of contents</span>
+            </button>
+            <div class="insight-toc-mobile__panel" id="insight-toc-mobile-panel" data-insight-toc-panel hidden>
+              <p class="font-caption text-[10px] uppercase tracking-[0.18em] text-amn-brown/45">Table of contents</p>
+              <ol class="insight-toc__list mt-3" data-insight-toc-mobile-list></ol>
+            </div>
+          </div>
           <p class="insight-deck font-body-secondary text-lg leading-relaxed text-amn-brown/75 md:text-xl">
             {data.description}
           </p>
@@ -296,7 +306,7 @@ const jsonLd = {
               </ul>
             </div>
 
-            <nav class="insight-aside-card insight-toc" aria-label="Table of contents" data-insight-toc hidden>
+            <nav class="insight-aside-card insight-toc hidden lg:block" aria-label="Table of contents" data-insight-toc hidden>
               <p class="font-caption text-[10px] uppercase tracking-[0.18em] text-amn-brown/45">
                 Table of contents
               </p>
@@ -392,6 +402,10 @@ const jsonLd = {
   const toc = document.querySelector<HTMLElement>('[data-insight-toc]');
   const list = toc?.querySelector<HTMLOListElement>('[data-insight-toc-list]');
   const moreBtn = toc?.querySelector<HTMLButtonElement>('[data-insight-toc-more]');
+  const mobile = document.querySelector<HTMLElement>('[data-insight-toc-mobile]');
+  const mobileList = mobile?.querySelector<HTMLOListElement>('[data-insight-toc-mobile-list]');
+  const toggleBtn = mobile?.querySelector<HTMLButtonElement>('[data-insight-toc-toggle]');
+  const panel = mobile?.querySelector<HTMLElement>('[data-insight-toc-panel]');
   const headings = Array.from(
     document.querySelectorAll<HTMLElement>(
       '.insight-prose h2, #insight-faq-heading, #insight-closing-heading',
@@ -407,22 +421,29 @@ const jsonLd = {
         .replace(/^-+|-+$/g, '')
         .slice(0, 60) || 'section';
 
-    const links = headings.map((heading) => {
+    const buildLinks = (target: HTMLOListElement) =>
+      headings.map((heading) => {
+        const li = document.createElement('li');
+        const a = document.createElement('a');
+        a.href = `#${heading.id}`;
+        a.textContent = (heading.textContent ?? '').trim();
+        a.className = 'insight-toc__link';
+        li.appendChild(a);
+        target.appendChild(li);
+        return a;
+      });
+
+    headings.forEach((heading) => {
       if (!heading.id) {
         let id = slugify(heading.textContent ?? '');
         while (used.has(id) || document.getElementById(id)) id += '-x';
         heading.id = id;
       }
       used.add(heading.id);
-      const li = document.createElement('li');
-      const a = document.createElement('a');
-      a.href = `#${heading.id}`;
-      a.textContent = (heading.textContent ?? '').trim();
-      a.className = 'insight-toc__link';
-      li.appendChild(a);
-      list.appendChild(li);
-      return a;
     });
+
+    const links = buildLinks(list);
+    const mobileLinks = mobileList ? buildLinks(mobileList) : [];
 
     const COLLAPSED = 4;
     if (links.length > COLLAPSED) {
@@ -438,20 +459,36 @@ const jsonLd = {
       }
     }
     toc.hidden = false;
+    if (mobile) mobile.hidden = false;
+
+    const closePanel = () => {
+      if (!panel || !toggleBtn) return;
+      panel.hidden = true;
+      toggleBtn.setAttribute('aria-expanded', 'false');
+    };
+    toggleBtn?.addEventListener('click', () => {
+      if (!panel) return;
+      const open = panel.hidden;
+      panel.hidden = !open;
+      toggleBtn.setAttribute('aria-expanded', String(open));
+    });
+    mobileLinks.forEach((a) => a.addEventListener('click', closePanel));
+    document.addEventListener('click', (event) => {
+      if (panel && !panel.hidden && !mobile?.contains(event.target as Node)) closePanel();
+    });
+    document.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape') closePanel();
+    });
 
     const setActive = (id: string) => {
-      links.forEach((a) => {
+      [...links, ...mobileLinks].forEach((a) => {
         const on = a.getAttribute('href') === `#${id}`;
         a.classList.toggle('is-active', on);
         if (on) a.setAttribute('aria-current', 'true');
         else a.removeAttribute('aria-current');
       });
-      const active = links.find((a) => a.getAttribute('href') === `#${id}`);
-      const idx = active ? links.indexOf(active) : -1;
-      if (idx >= COLLAPSED && list.classList.contains('is-collapsed')) {
-        // keep the active item visible while collapsed
-        active?.parentElement?.setAttribute('data-show', '');
-      }
+      const idx = links.findIndex((a) => a.getAttribute('href') === `#${id}`);
+      if (idx >= COLLAPSED) links[idx].parentElement?.setAttribute('data-show', '');
     };
 
     const observer = new IntersectionObserver(
@@ -711,5 +748,32 @@ const jsonLd = {
 
   :global(html) {
     scroll-behavior: smooth;
+  }
+
+  .insight-toc-mobile {
+    @apply sticky z-40 mb-6;
+    top: 4.5rem;
+  }
+
+  .insight-toc-mobile__btn {
+    @apply flex w-full items-center justify-center gap-2 rounded-full border border-amn-brown/20 bg-white px-5 py-2.5 font-body-secondary text-sm text-amn-dark;
+    box-shadow: 0 6px 20px rgba(10, 10, 10, 0.06);
+  }
+
+  .insight-toc-mobile__panel {
+    @apply absolute left-0 right-0 top-full mt-2 max-h-[60vh] overflow-y-auto rounded-[1.15rem] border border-amn-brown/10 bg-white p-5;
+    box-shadow: 0 16px 40px rgba(10, 10, 10, 0.14);
+  }
+
+  .insight-toc-mobile__panel[hidden] {
+    display: none;
+  }
+
+  .insight-toc-mobile__panel :global(.insight-toc__link) {
+    @apply block rounded-md border-l-2 border-transparent py-1.5 pl-3 pr-1 font-body-secondary text-sm leading-snug text-amn-brown/70;
+  }
+
+  .insight-toc-mobile__panel :global(.insight-toc__link.is-active) {
+    @apply border-amn-blue font-medium text-amn-dark;
   }
 </style>

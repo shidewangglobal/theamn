@@ -7,7 +7,8 @@ description: >-
 publishDate: 2026-12-15
 section: Growing brands
 category: Insights
-coverImage: /images/hero-cover.jpeg
+coverImage: /images/home/best-performance-marketing-agencies-billboard.jpg
+coverAlt: A lit billboard showing a bellhop on a luggage-laden delivery scooter marked Grand Hotel, beside a large storefront sign on a tiled wall
 featured: false
 draft: false
 seoTitle: What Sets the Best Performance Marketing Agencies Apart | The AMN

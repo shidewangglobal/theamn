@@ -7,7 +7,8 @@ description: >-
 publishDate: 2026-12-17
 section: Growing brands
 category: Insights
-coverAlt: Abstract grainy gradient in deep purple, burnt orange and navy tones
+coverImage: /images/home/performance-marketing-channels-courtyard.jpg
+coverAlt: A whitewashed hotel courtyard with white sun loungers on a timber deck, numbered wooden room doors, a hammock and palm trees
 featured: false
 draft: false
 seoTitle: Performance Marketing Channels and Where Hotels Should Invest | The AMN Network

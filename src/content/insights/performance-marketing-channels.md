@@ -84,6 +84,20 @@ Display and native advertising can support the same broader objective by placing
 
 This is why judging every channel by last-click bookings can be misleading. A guest may first discover a resort through social media, return through a search engine and eventually book directly. The final interaction does not necessarily represent the entire journey.
 
+<div class="jflow-img">
+
+![Illustrative scenario titled One booking, three channels. A guest discovers a resort through paid social, returns through paid search and books direct. Last-click reporting credits paid search and gives paid social none, although each channel did a different job. Three questions to ask before adding budget: does it generate additional direct bookings, is the acquisition cost acceptable, and would the booking have happened anyway.](/images/home/performance-marketing-channels-journey.jpg)
+
+</div>
+
+<div class="jflow" role="group" aria-label="Illustrative scenario: one booking, three channels">
+<p class="jflow__label">Illustrative scenario: one booking, three channels</p>
+<div class="jflow__step" style="--accent:#1c4653"><div class="jflow__head"><span class="jflow__num">1</span><span><span class="jflow__tag">Creates demand</span><span class="jflow__ch">Paid social</span></span></div><div class="jflow__row"><span class="jflow__k">What the guest does</span><p>Sees the resort while following travel content. Interested, but not ready to book.</p></div><div class="jflow__row"><span class="jflow__k">What the report may show</span><p>Impressions and engagement. No booking is attributed to this step.</p></div></div><div class="jflow__step" style="--accent:#0079b8"><div class="jflow__head"><span class="jflow__num">2</span><span><span class="jflow__tag">Captures demand</span><span class="jflow__ch">Paid search</span></span></div><div class="jflow__row"><span class="jflow__k">What the guest does</span><p>Returns later and searches for the hotel by name or destination, then clicks the ad.</p></div><div class="jflow__row"><span class="jflow__k">What the report may show</span><p>The booking is credited here, as the last click before the reservation.</p><span class="jflow__badge">Credited in last-click report</span></div></div><div class="jflow__step" style="--accent:#0a0a0a"><div class="jflow__head"><span class="jflow__num">3</span><span><span class="jflow__tag">Converts demand</span><span class="jflow__ch">Direct booking</span></span></div><div class="jflow__row"><span class="jflow__k">What the guest does</span><p>Completes the reservation on the hotel’s own booking engine.</p></div><div class="jflow__row"><span class="jflow__k">What the report may show</span><p>Revenue appears in the hotel’s own booking and revenue data.</p></div></div>
+<div class="jflow__panel"><span class="jflow__k">What last-click reporting sees</span><p class="jflow__big">Search gets the credit. Social gets none.</p><p>The final interaction is treated as the whole story, so the channel that introduced the resort can look as if it contributed nothing.</p></div>
+<div class="jflow__panel jflow__panel--dark"><span class="jflow__k">What actually happened</span><p class="jflow__big">Each channel did a different job.</p><p>Social introduced the property, search captured the intent and the booking engine converted it. The final interaction is not the entire journey.</p></div>
+<div class="jflow__ask"><p class="jflow__big">Before adding budget, ask</p><ol><li>Does it generate additional direct bookings?</li><li>Is the acquisition cost acceptable?</li><li>Would the booking have happened anyway?</li></ol></div>
+</div>
+
 Hotels should still expect evidence of value, examining audience quality, engagement and whether these campaigns contribute to demand beyond what would have happened without them.
 
 ## Making existing relationships more valuable

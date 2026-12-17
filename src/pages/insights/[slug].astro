@@ -713,6 +713,132 @@ const jsonLd = {
     }
   }
 
+  /* Channels journey: image on tablet and up, stacked cards on mobile */
+  .insight-prose :global(.jflow-img) {
+    @apply my-8;
+  }
+
+  .insight-prose :global(.jflow-img img) {
+    @apply h-auto w-full rounded-[1rem] border border-amn-brown/10;
+  }
+
+  .insight-prose :global(.jflow) {
+    @apply my-8 hidden;
+  }
+
+  .insight-prose :global(.jflow__label) {
+    @apply mb-3 px-1 font-caption text-xs uppercase tracking-wider text-amn-brown/55;
+  }
+
+  .insight-prose :global(.jflow__step) {
+    @apply mb-4 overflow-hidden rounded-2xl border border-amn-brown/10 bg-white;
+    box-shadow: 0 6px 18px -10px rgba(10, 10, 10, 0.25);
+  }
+
+  .insight-prose :global(.jflow__head) {
+    @apply flex items-center gap-3 px-4 py-3 text-white;
+    background: var(--accent);
+  }
+
+  .insight-prose :global(.jflow__head > span:last-child) {
+    @apply flex flex-col;
+  }
+
+  .insight-prose :global(.jflow__num) {
+    @apply flex h-8 w-8 shrink-0 items-center justify-center rounded-full font-caption text-xs;
+    background: rgba(255, 255, 255, 0.18);
+  }
+
+  .insight-prose :global(.jflow__tag) {
+    @apply font-caption text-[0.625rem] font-semibold uppercase tracking-widest text-white/80;
+  }
+
+  .insight-prose :global(.jflow__ch) {
+    @apply font-headline-bold text-base leading-snug text-white;
+  }
+
+  .insight-prose :global(.jflow__row) {
+    @apply px-4 py-3;
+  }
+
+  .insight-prose :global(.jflow__row + .jflow__row) {
+    @apply border-t border-amn-brown/10;
+  }
+
+  .insight-prose :global(.jflow__k) {
+    @apply mb-1 block font-caption text-[0.6875rem] font-semibold uppercase tracking-wider text-amn-brown/60;
+  }
+
+  .insight-prose :global(.jflow__row p),
+  .insight-prose :global(.jflow__panel p),
+  .insight-prose :global(.jflow__ask li) {
+    @apply mb-0 text-sm leading-relaxed;
+  }
+
+  .insight-prose :global(.jflow__badge) {
+    @apply mt-2 inline-block rounded-full bg-amn-blue/10 px-3 py-1 font-caption text-xs font-semibold;
+    color: #0079b8;
+  }
+
+  .insight-prose :global(.jflow__panel) {
+    @apply mb-4 rounded-2xl border border-amn-brown/10 bg-white px-5 py-4;
+  }
+
+  .insight-prose :global(.jflow__panel--dark) {
+    @apply border-0 text-white;
+    background: #1c4653;
+  }
+
+  .insight-prose :global(.jflow__panel--dark .jflow__k) {
+    color: #7fd4ff;
+  }
+
+  .insight-prose :global(.jflow__panel p + p) {
+    @apply mt-2;
+  }
+
+  .insight-prose :global(.jflow__big) {
+    @apply font-headline-bold text-lg leading-snug;
+  }
+
+  .insight-prose :global(.jflow__panel .jflow__big) {
+    @apply text-lg text-amn-dark;
+  }
+
+  .insight-prose :global(.jflow__panel--dark .jflow__big) {
+    @apply text-white;
+  }
+
+  .insight-prose :global(.jflow__ask) {
+    @apply rounded-2xl px-5 py-4 text-white;
+    background: #0f2a38;
+  }
+
+  .insight-prose :global(.jflow__ask ol) {
+    @apply mb-0 ml-0 mt-3 list-none space-y-2;
+    counter-reset: q;
+  }
+
+  .insight-prose :global(.jflow__ask li) {
+    @apply flex items-start gap-3 text-white/90;
+    counter-increment: q;
+  }
+
+  .insight-prose :global(.jflow__ask li::before) {
+    content: counter(q);
+    @apply flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-white/15 font-caption text-[0.6875rem] text-white;
+  }
+
+  @media (max-width: 767px) {
+    .insight-prose :global(.jflow) {
+      display: block;
+    }
+
+    .insight-prose :global(.jflow-img) {
+      display: none;
+    }
+  }
+
   .insight-prose :global(a) {
     @apply text-amn-blue underline-offset-2 transition hover:underline;
   }

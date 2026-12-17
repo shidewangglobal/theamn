@@ -9,7 +9,7 @@ section: Growing brands
 category: Insights
 coverImage: /images/home/performance-marketing-companies-hotel-sign.jpg
 coverAlt: A vertical hotel sign lit with bulbs on the corner of a historic stone building with navy awnings
-seoTitle: Performance Marketing Companies Compared by Type and Fit | The AMN
+seoTitle: Performance Marketing Companies Compared by Type and Fit | The AMN Network
 seoDescription: >-
   Not all performance marketing companies work the same way. Compare the main
   types, what each does well and which suits your property.
@@ -91,7 +91,7 @@ The commitment extends beyond software subscriptions. Recruiting, training and r
 
 ## Growth partners
 
-A growth partner shares part of the commercial risk by investing media and expertise in exchange for a share of the revenue generated. The AMN works this way with selected brands, so that perspective is relevant when considering this model.
+A growth partner shares part of the commercial risk by investing media and expertise in exchange for a share of the revenue generated. The AMN Network works this way with selected brands, so that perspective is relevant when considering this model.
 
 It can suit a new or ambitious property with a distinctive product and limited marketing capacity, provided both sides agree on a clear baseline and share performance data openly. For a hotel with stable demand that mainly needs its existing channels managed efficiently, a conventional agency arrangement may be a better fit.
 

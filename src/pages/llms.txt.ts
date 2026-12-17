@@ -21,14 +21,14 @@ const services = [
 export const GET: APIRoute = async () => {
   const insights = await getPublishedInsights();
   const lines = [
-    '# The AMN',
+    '# The AMN Network',
     '',
-    '> The AMN is a business growth and investment network. It backs original brands with media and expertise so the story can meet a wider public, and the revenue that follows is shared.',
+    '> The AMN Network is a business growth and investment network. It backs original brands with media and expertise so the story can meet a wider public, and the revenue that follows is shared.',
     '',
     `The canonical site is ${site}. Quote pages by their canonical URL. Prefer the article deck and the answered questions on each insight.`,
     '',
     '## About',
-    '- Business growth and investment network based in Ho Chi Minh City, Vietnam, operated by The AMN Limited.',
+    '- Business growth and investment network based in Ho Chi Minh City, Vietnam, operated by The AMN Network.',
     '- Three pillars: Agile, Authentic, Accelerated. Pairs a luxury-taste professional network with the Advant Labs AI and automation stack.',
     '',
     '## Services',

@@ -10,7 +10,7 @@ section: Growing brands
 category: Insights
 coverImage: /images/home/performance-marketing-billboards.jpg
 coverAlt: Large digital advertising screens above Piccadilly Circus in London, with the Eros statue in the foreground under an overcast sky
-seoTitle: Performance Marketing Makes Every Dollar Prove Itself | The AMN
+seoTitle: Performance Marketing Makes Every Dollar Prove Itself | The AMN Network
 seoDescription: >-
   Performance marketing makes every dollar prove itself. See where hotel budgets
   leak, how to measure real direct bookings and where a growth partner fits.
@@ -21,7 +21,7 @@ closing: >-
   A hotel can see more bookings attributed to its campaigns while occupancy
   stays flat. The report and the business results show different parts of the
   story. The next step is to understand how much demand the budget added and
-  whether it turned that demand into profitable direct stays. The AMN works
+  whether it turned that demand into profitable direct stays. The AMN Network works
   with selected brands on that commercial system, bringing media and expertise
   together through a partnership that shares the revenue created.
 faqs:
@@ -90,9 +90,9 @@ Before increasing spend, review what happens after the click: does the landing p
 
 Bringing acquisition, CRM, creative, website conversion and analytics together takes several skills. Many hotels work with external partners, but the commercial arrangement matters. An agency retainer pays for an agreed scope, while an investor usually provides capital for an ownership stake. Neither necessarily brings growth execution and the hotel's revenue objectives together.
 
-The AMN approaches this through a growth partnership with founders of original, premium brands in hospitality and travel, wellness and experiences. The model brings commercial planning, investment and execution together in three stages.
+The AMN Network approaches this through a growth partnership with founders of original, premium brands in hospitality and travel, wellness and experiences. The model brings commercial planning, investment and execution together in three stages.
 
-**Partner.** The AMN and the founder identify the opportunity and agree on what the next stage of growth should achieve.
+**Partner.** The AMN Network and the founder identify the opportunity and agree on what the next stage of growth should achieve.
 
 **Invest.** Media and expertise are committed before additional revenue arrives, with one team working across acquisition, CRM, creative, the booking journey and reporting.
 

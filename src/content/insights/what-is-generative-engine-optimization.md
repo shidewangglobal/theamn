@@ -9,7 +9,7 @@ category: Insights
 seoTitle: What is GEO? Generative Engine Optimization for Luxury Hotels
 seoDescription: >-
   Learn how Generative Engine Optimization (GEO) helps luxury hotels and resorts
-  get discovered in AI-powered search, and how THE AMN approaches it.
+  get discovered in AI-powered search, and how The AMN Network approaches it.
 ogImage: /images/luxury-content-hero.jpg
 coverImage: /images/luxury-content-hero.jpg
 featured: true

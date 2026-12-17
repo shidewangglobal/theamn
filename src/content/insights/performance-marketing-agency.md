@@ -10,7 +10,7 @@ section: Growing brands
 category: Insights
 coverImage: /images/home/performance-marketing-agency-desk.jpg
 coverAlt: A laptop showing a plan on screen beside a window that looks out on bare trees and a park in grey light
-seoTitle: Choose a Performance Marketing Agency That Earns Its Fee | The AMN
+seoTitle: Choose a Performance Marketing Agency That Earns Its Fee | The AMN Network
 seoDescription: >-
   Hiring a performance marketing agency? Learn how pay models shape results and
   which questions to settle before you sign.
@@ -22,7 +22,7 @@ closing: >-
   it gains when advertising spend rises and what it gains when the hotel's
   revenue does. The agreement behind the work decides how both sides define
   success, share responsibility and make decisions when conditions change. The
-  AMN works with selected brands on that commercial system, bringing media and
+  AMN Network works with selected brands on that commercial system, bringing media and
   expertise together through a partnership that shares the revenue created.
 faqs:
   - question: How long should the first contract with a performance marketing agency run?
@@ -75,7 +75,7 @@ Other arrangements link payment more directly to outcomes. A fee per booking or 
 
 Each model comes with different considerations. A smaller property with limited booking volume may find a results-based arrangement difficult to sustain, while a hotel with reliable data and established demand may have more scope to explore revenue sharing.
 
-The AMN works with selected hospitality brands through revenue-share partnerships, so we have a direct interest in this model. For any hotel evaluating an agency, however, the useful comparison is broader: what does the agency gain when advertising spend increases, and what does it gain when the hotel's actual revenue grows? Understanding that distinction helps reveal whether both sides are working towards the same commercial outcome.
+The AMN Network works with selected hospitality brands through revenue-share partnerships, so we have a direct interest in this model. For any hotel evaluating an agency, however, the useful comparison is broader: what does the agency gain when advertising spend increases, and what does it gain when the hotel's actual revenue grows? Understanding that distinction helps reveal whether both sides are working towards the same commercial outcome.
 
 ## Agree on what a successful result looks like
 

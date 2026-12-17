@@ -10,7 +10,7 @@ section: Growing brands
 category: Insights
 coverImage: /images/home/performance-marketing-services-resort.jpg
 coverAlt: A tiered resort building with green terraced roofs rising behind palm trees and a turquoise pool
-seoTitle: Performance Marketing Services and What Each Should Deliver | The AMN
+seoTitle: Performance Marketing Services and What Each Should Deliver | The AMN Network
 seoDescription: >-
   From paid search to affiliate and CRO, here is what performance marketing
   services include and the results each should be held to.
@@ -21,7 +21,7 @@ closing: >-
   This is also where coordination becomes important. When different suppliers
   manage paid search, social campaigns, email and conversion optimisation
   independently, each may report positive results while the hotel struggles to
-  understand their combined contribution. The AMN approaches these services as
+  understand their combined contribution. The AMN Network approaches these services as
   connected parts of one commercial growth system, with accountability for how
   they work together.
 faqs:

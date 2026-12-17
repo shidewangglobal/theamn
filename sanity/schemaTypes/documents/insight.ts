@@ -207,7 +207,7 @@ export const insight = defineType({
       title: 'Author',
       type: 'string',
       group: 'settings',
-      initialValue: 'The AMN Limited',
+      initialValue: 'The AMN Network',
       description: 'Shown in article schema for E-E-A-T.',
     }),
     defineField({

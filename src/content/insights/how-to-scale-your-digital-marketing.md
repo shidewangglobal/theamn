@@ -10,7 +10,7 @@ section: Growing brands
 category: Insights
 coverImage: /images/home/hero-positano.jpg
 coverAlt: A cliffside coastal town in warm evening light, seen from the water
-seoTitle: How to Scale Digital Marketing for an Established Brand | The AMN
+seoTitle: How to Scale Digital Marketing for an Established Brand | The AMN Network
 seoDescription: >-
   How established brands can scale digital marketing, tell incremental demand
   from demand that already exists, and see what a higher budget actually buys.
@@ -19,7 +19,7 @@ draft: false
 closingTitle: If the offer is already chosen
 closing: >-
   If the brand already has something people choose, the next opportunity is
-  how that demand is found, kept, and turned into a booking or a sale. The AMN
+  how that demand is found, kept, and turned into a booking or a sale. The AMN Network
   works with selected brands on that commercial system, and shares the revenue
   that follows.
 faqs:

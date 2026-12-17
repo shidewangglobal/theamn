@@ -8,19 +8,19 @@ type JsonLdNode = Record<string, unknown>;
 const organization = (): JsonLdNode => ({
   '@type': 'Organization',
   '@id': organizationId,
-  name: 'The AMN Limited',
+  name: 'The AMN Network',
   url: siteUrl,
-  alternateName: 'THE AMN',
-  legalName: 'The AMN Limited',
+  alternateName: 'The AMN',
+  legalName: 'The AMN Network',
   logo: {
     '@type': 'ImageObject',
     '@id': `${siteUrl}/#logo`,
     url: `${siteUrl}/logos/amn-logo-full.png`,
-    caption: 'The AMN',
+    caption: 'The AMN Network',
   },
   image: `${siteUrl}/images/hero-cover.jpeg`,
   description:
-    'The AMN is a digital investment partner for original brands, and a marketing services team for premium hospitality.',
+    'The AMN Network is a digital investment partner for original brands, and a marketing services team for premium hospitality.',
   email: 'dat.vuong@theamn.network',
   telephone: '+84905930309',
   address: {
@@ -80,7 +80,7 @@ const breadcrumb = (page: { url: string; name: string }): JsonLdNode[] => {
       '@type': 'BreadcrumbList',
       '@id': `${page.url}#breadcrumb`,
       itemListElement: [
-        { '@type': 'ListItem', position: 1, name: 'The AMN', item: `${siteUrl}/` },
+        { '@type': 'ListItem', position: 1, name: 'The AMN Network', item: `${siteUrl}/` },
         { '@type': 'ListItem', position: 2, name: page.name.split('|')[0].trim(), item: page.url },
       ],
     },
@@ -90,7 +90,7 @@ const breadcrumb = (page: { url: string; name: string }): JsonLdNode[] => {
 const website = (): JsonLdNode => ({
   '@type': 'WebSite',
   '@id': websiteId,
-  name: 'The AMN',
+  name: 'The AMN Network',
   url: siteUrl,
   publisher: { '@id': organizationId },
 });

@@ -21,9 +21,9 @@ export const GET: APIRoute = async () => {
   });
 
   const body = [
-    '# The AMN: full text',
+    '# The AMN Network: full text',
     '',
-    `> Answers and summaries from ${site}. The AMN is a business growth and investment network for original brands and premium hospitality, based in Ho Chi Minh City, Vietnam. Short index: ${site}/llms.txt`,
+    `> Answers and summaries from ${site}. The AMN Network is a business growth and investment network for original brands and premium hospitality, based in Ho Chi Minh City, Vietnam. Short index: ${site}/llms.txt`,
     '',
     ...sections.flatMap((section) => [section, '']),
   ].join('\n');

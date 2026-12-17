@@ -28,7 +28,7 @@ interface Props {
 }
 
 const {
-  title = 'The AMN | Build Demand. Share Revenue.',
+  title = 'The AMN Network | Build Demand. Share Revenue.',
   description = 'Original brands, backed with media and expertise, so the story can meet a wider public and the revenue that follows is shared.',
   navLinks = [
     { href: '#growth', label: 'Growth' },
@@ -49,9 +49,9 @@ const {
   ogImage = '/images/home/hero-positano.jpg',
 } = Astro.props;
 
-const siteName = 'the amn';
+const siteName = 'The AMN Network';
 const siteUrl = 'https://theamn.network';
-const fullTitle = title.includes('The AMN') || title.includes(siteName) ? title : `${title} | ${siteName}`;
+const fullTitle = title.includes('The AMN Network') || title.includes(siteName) ? title : `${title} | ${siteName}`;
 const canonicalURL = new URL(Astro.url.pathname, Astro.site);
 const ogImageUrl = new URL(ogImage, siteUrl).toString();
 const structuredData = siteGraph({
@@ -101,7 +101,7 @@ const structuredData = siteGraph({
           <img
             id="header-logo"
             src="/assets/amn-logo-header-dark.png"
-            alt="the amn"
+            alt="The AMN Network"
             class="h-8 w-auto transition-opacity duration-[350ms] ease-[cubic-bezier(0.22,1,0.36,1)] md:h-9"
             width="160"
             height="48"

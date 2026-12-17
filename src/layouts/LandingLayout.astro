@@ -7,11 +7,11 @@ interface Props {
 }
 
 const {
-  title = 'The AMN | Authentic. Agile. Accelerated.',
-  description = 'THE AMN elevates multi-market revenue and direct bookings for premium hotels and resorts through AI-driven digital marketing operations.',
+  title = 'The AMN Network | Authentic. Agile. Accelerated.',
+  description = 'The AMN Network elevates multi-market revenue and direct bookings for premium hotels and resorts through AI-driven digital marketing operations.',
 } = Astro.props;
 
-const siteName = 'the amn';
+const siteName = 'The AMN Network';
 const siteUrl = 'https://theamn.network';
 const fullTitle = title.includes(siteName) ? title : `${title} | ${siteName}`;
 const canonicalURL = new URL(Astro.url.pathname, Astro.site);
@@ -61,7 +61,7 @@ const navLinks = [
           <img
             id="header-logo"
             src="/assets/amn-logo-header-dark.png"
-            alt="the amn"
+            alt="The AMN Network"
             class="h-8 w-auto transition-opacity duration-[350ms] ease-[cubic-bezier(0.22,1,0.36,1)] md:h-9"
             width="160"
             height="48"

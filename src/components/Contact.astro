@@ -8,7 +8,7 @@ interface Props {
 const {
   eyebrow = 'Connect',
   headline = "Let's elevate your brand",
-  lede = 'For more in-depth conversations about how THE AMN can elevate your premium hospitality brand, reach out to our team. We\'d love to explore how authentic storytelling, agile operations, and accelerated performance can transform your digital presence.',
+  lede = 'For more in-depth conversations about how The AMN Network can elevate your premium hospitality brand, reach out to our team. We\'d love to explore how authentic storytelling, agile operations, and accelerated performance can transform your digital presence.',
 } = Astro.props;
 
 const formAction = import.meta.env.PUBLIC_FORMSPREE_URL || 'https://formspree.io/f/mqevznok';
@@ -75,7 +75,7 @@ const timezones = [
             novalidate
           >
             <input type="hidden" name="_next" value={successReturnUrl} />
-            <input type="hidden" name="_subject" value="New call request, The AMN website" />
+            <input type="hidden" name="_subject" value="New call request, The AMN Network website" />
             <div class="contact-form-row grid gap-2.5 sm:grid-cols-2">
               <div>
                 <label for="name" class="font-caption mb-1 block text-[10px] uppercase tracking-wider text-amn-brown/55">Name</label>

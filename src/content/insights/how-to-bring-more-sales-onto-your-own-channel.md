@@ -9,7 +9,7 @@ section: Growing brands
 category: Insights
 coverImage: /images/home/focus-hospitality.jpg
 coverAlt: A resort pool at dusk, with lounge chairs and a lit dining terrace
-seoTitle: How to Bring More Sales Onto Your Own Channel | The AMN
+seoTitle: How to Bring More Sales Onto Your Own Channel | The AMN Network
 seoDescription: >-
   How owners bring more bookings and purchases onto their own channel: leave
   the shelf that introduces new people, and stop paying that price again for

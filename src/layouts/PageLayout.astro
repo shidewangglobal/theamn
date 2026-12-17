@@ -45,10 +45,10 @@ const {
   jsonLd,
 } = Astro.props;
 
-const siteName = 'the amn';
+const siteName = 'The AMN Network';
 const siteUrl = 'https://theamn.network';
 const documentTitle =
-  title.includes('The AMN') || title.includes('the amn') ? title : `${title} | ${siteName}`;
+  title.includes('The AMN Network') || title.includes('the amn') ? title : `${title} | ${siteName}`;
 const resolvedCanonical = canonicalUrl ?? new URL(Astro.url.pathname, Astro.site).toString();
 const resolvedOgTitle = ogTitle ?? documentTitle;
 const resolvedOgDescription = ogDescription ?? description;

@@ -15,7 +15,7 @@
         <meta charset="UTF-8"/>
         <meta name="viewport" content="width=device-width, initial-scale=1"/>
         <meta name="robots" content="noindex, follow"/>
-        <title>XML Sitemap — The AMN</title>
+        <title>XML Sitemap — The AMN Network</title>
         <style>
           * { box-sizing: border-box; margin: 0; padding: 0; }
           body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 14px; color: #3c3936; background: #f6f5f2; }
@@ -102,7 +102,7 @@
           </xsl:if>
         </div>
 
-        <div id="footer">The AMN · <a href="https://theamn.network/">theamn.network</a></div>
+        <div id="footer">The AMN Network · <a href="https://theamn.network/">theamn.network</a></div>
       </body>
     </html>
   </xsl:template>

@@ -86,7 +86,7 @@ Edit in Studio → Check SEO preview & publish checklist → Publish → Site re
 | Field | Required | Description |
 |-------|----------|-------------|
 | **Before you publish** | — | Checklist (read-only) |
-| **Author** | No | Default: The AMN Limited; used in Article schema |
+| **Author** | No | Default: The AMN Network; used in Article schema |
 | **Publish date** | Yes | Display date on the website |
 | **Updated date** | No | Set when the article is materially refreshed |
 | **Featured on Insights hub** | No | Large hero card on `/insights` |

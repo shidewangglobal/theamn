@@ -9,7 +9,7 @@ section: Growing brands
 category: Insights
 coverImage: /images/home/performance-marketing-companies-hotel-sign.jpg
 coverAlt: A vertical hotel sign lit with bulbs on the corner of a historic stone building with navy awnings
-seoTitle: Performance Marketing Companies Compared by Type and Fit | The AMN
+seoTitle: Performance Marketing Companies Compared by Type and Fit | The AMN Network
 seoDescription: >-
   Not all performance marketing companies work the same way. Compare the main
   types, what each does well and which suits your property.
@@ -46,11 +46,24 @@ faqs:
       measured against agreed goals.
 ---
 
-![Infographic comparing five types of performance marketing company: independent specialists, hospitality-focused agencies, large and network agencies, in-house teams supported by software, and growth partners, with the best fit and key consideration for each](/images/home/performance-marketing-company-types.jpg)
-
 When a 30-room hotel and a group operating ten properties look for a performance marketing company, they are rarely looking for the same thing. The smaller property may need help building demand, while the group may need consistent reporting across several markets and booking engines. Comparing companies by service list or price can hide these differences, especially when very different providers use similar language to describe what they do.
 
 A better starting point is the type of company. Each has its strengths, limitations and ideal working conditions. How a company charges for its work is a separate consideration, explored in [how to choose a performance marketing agency](/insights/performance-marketing-agency). Here, the focus is on what each type brings to the relationship.
+
+<div class="types-infographic">
+
+![Infographic comparing five types of performance marketing company: independent specialists, hospitality-focused agencies, large and network agencies, in-house teams supported by software, and growth partners, with the best fit and key consideration for each](/images/home/performance-marketing-company-types.jpg)
+
+</div>
+
+<div class="ptable-wrap">
+<table class="ptable">
+<caption class="ptable__caption">Five types of performance marketing company at a glance</caption>
+<thead><tr><th scope="col">Type</th><th scope="col">What they offer</th><th scope="col">Best suited to</th><th scope="col">Key consideration</th></tr></thead>
+<tbody><tr class="ptable__row" style="--accent:#14405f"><th scope="row" class="ptable__type"><span class="ptable__num">01</span><span>Independent specialists &amp; small studios</span></th><td data-label="What they offer">Direct access to experienced professionals, with quick decision-making.</td><td data-label="Best suited to">Properties with a defined need, such as improving paid search.</td><td data-label="Key consideration">Capacity and cover during leave.</td></tr><tr class="ptable__row" style="--accent:#1c8aa6"><th scope="row" class="ptable__type"><span class="ptable__num">02</span><span>Hospitality-focused agencies</span></th><td data-label="What they offer">Deep knowledge of the hotel sector, from booking windows to OTA dynamics.</td><td data-label="Best suited to">Hotels that want industry expertise.</td><td data-label="Key consideration">Which team will work on your account?</td></tr><tr class="ptable__row" style="--accent:#7d8a47"><th scope="row" class="ptable__type"><span class="ptable__num">03</span><span>Large &amp; network agencies</span></th><td data-label="What they offer">Broad capabilities across channels and markets.</td><td data-label="Best suited to">Groups and multi-market portfolios.</td><td data-label="Key consideration">Minimum budgets and account continuity.</td></tr><tr class="ptable__row" style="--accent:#d99a2b"><th scope="row" class="ptable__type"><span class="ptable__num">04</span><span>In-house teams supported by software</span></th><td data-label="What they offer">Full control over strategy and data, powered by the right tools.</td><td data-label="Best suited to">Properties with the resources to build a team.</td><td data-label="Key consideration">Investment in people and technology.</td></tr><tr class="ptable__row" style="--accent:#6b4f7f"><th scope="row" class="ptable__type"><span class="ptable__num">05</span><span>Growth partners</span></th><td data-label="What they offer">Shared risk, shared reward through investment and performance.</td><td data-label="Best suited to">Ambitious properties with strong products.</td><td data-label="Key consideration">Agree a clear baseline and shared goals.</td></tr></tbody>
+</table>
+<div class="ptable__questions"><p class="ptable__questions-title">Key questions for any partnership</p><ol><li>What are your business goals?</li><li>What type of expertise do you need?</li><li>Can you provide reliable data?</li><li>Who will work on your account?</li><li>How will success be measured?</li></ol><p class="ptable__questions-close">The right choice is the one that fits your property, your goals and your stage of growth.</p></div>
+</div>
 
 ## Independent specialists and small studios
 
@@ -78,7 +91,7 @@ The commitment extends beyond software subscriptions. Recruiting, training and r
 
 ## Growth partners
 
-A growth partner shares part of the commercial risk by investing media and expertise in exchange for a share of the revenue generated. The AMN works this way with selected brands, so that perspective is relevant when considering this model.
+A growth partner shares part of the commercial risk by investing media and expertise in exchange for a share of the revenue generated. The AMN Network works this way with selected brands, so that perspective is relevant when considering this model.
 
 It can suit a new or ambitious property with a distinctive product and limited marketing capacity, provided both sides agree on a clear baseline and share performance data openly. For a hotel with stable demand that mainly needs its existing channels managed efficiently, a conventional agency arrangement may be a better fit.
 

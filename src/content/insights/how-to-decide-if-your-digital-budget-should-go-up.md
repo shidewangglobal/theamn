@@ -10,7 +10,7 @@ section: Growing brands
 category: Insights
 coverImage: /images/home/focus-pearls.jpg
 coverAlt: A pearl necklace resting in an open box
-seoTitle: Should Your Digital Marketing Budget Go Up? | The AMN
+seoTitle: Should Your Digital Marketing Budget Go Up? | The AMN Network
 seoDescription: >-
   How owners decide whether to increase digital spend: if a quieter month
   still brings the customers they want, the extra budget is activity. If those

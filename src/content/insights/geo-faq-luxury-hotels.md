@@ -6,7 +6,7 @@ description: >-
   brands, entity signals, content structure, and what actually moves the needle.
 publishDate: 2026-07-02
 category: Q&A
-seoTitle: GEO FAQ for Luxury Hotels | THE AMN Insights
+seoTitle: GEO FAQ for Luxury Hotels | The AMN Network Insights
 seoDescription: >-
   Answers to common GEO questions for luxury hotels: AI citations, semantic
   optimization, and how to improve brand visibility in generative search.

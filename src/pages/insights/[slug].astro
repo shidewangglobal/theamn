@@ -31,7 +31,7 @@ const sectionInsights = allInsights
 const relatedInsights = [
   ...sectionInsights.filter((item) => item.slug !== slug),
   ...allInsights.filter((item) => item.slug !== slug && item.data.section !== data.section),
-];
+].slice(0, 5);
 
 const sectionLabel = data.section;
 const sectionHash = data.section === 'Growing brands' ? 'growing-brands' : 'seo';

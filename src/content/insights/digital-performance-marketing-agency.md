@@ -7,7 +7,8 @@ description: >-
 publishDate: 2026-12-17
 section: Growing brands
 category: Insights
-coverAlt: Abstract grainy gradient in deep purple, burnt orange and navy tones
+coverImage: /images/home/digital-performance-marketing-agency-pool-terrace.jpg
+coverAlt: A white multi-storey hotel wrapping a sunlit pool terrace with wooden loungers and a large umbrella under a clear blue sky
 featured: false
 draft: false
 seoTitle: What a Digital Performance Marketing Agency Should Deliver | The AMN Network

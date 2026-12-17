@@ -604,6 +604,115 @@ const jsonLd = {
     @apply bg-white/60 font-medium text-amn-dark;
   }
 
+  /* Company-types comparison: infographic on tablet and up, table on mobile */
+  .insight-prose :global(.ptable-wrap) {
+    @apply my-8 hidden;
+  }
+
+  .insight-prose :global(.ptable) {
+    @apply mb-0 block border-0 text-sm;
+  }
+
+  .insight-prose :global(.ptable thead) {
+    @apply sr-only;
+  }
+
+  .insight-prose :global(.ptable tbody),
+  .insight-prose :global(.ptable__caption) {
+    @apply block;
+  }
+
+  .insight-prose :global(.ptable__caption) {
+    @apply mb-3 px-1 font-caption text-xs uppercase tracking-wider text-amn-brown/55;
+    text-align: left;
+  }
+
+  .insight-prose :global(.ptable__row) {
+    @apply mb-4 block overflow-hidden rounded-2xl border border-amn-brown/10 bg-[#fbf6ef];
+    border-top: 4px solid var(--accent);
+    box-shadow: 0 6px 18px -10px rgba(10, 10, 10, 0.25);
+  }
+
+  .insight-prose :global(.ptable__row > th),
+  .insight-prose :global(.ptable__row > td) {
+    @apply block border-0 px-4 text-left;
+  }
+
+  .insight-prose :global(.ptable__type) {
+    @apply flex items-center gap-3 py-3 font-headline-bold text-base leading-snug text-white;
+    background: var(--accent);
+  }
+
+  .insight-prose :global(.ptable__num) {
+    @apply flex h-8 w-8 shrink-0 items-center justify-center rounded-full border border-white/50 font-caption text-xs;
+    background: rgba(255, 255, 255, 0.16);
+  }
+
+  .insight-prose :global(.ptable__row > td) {
+    @apply py-3 leading-relaxed text-amn-brown;
+  }
+
+  .insight-prose :global(.ptable__row > td + td) {
+    @apply border-t border-amn-brown/10;
+  }
+
+  .insight-prose :global(.ptable__row > td::before) {
+    content: attr(data-label);
+    @apply mb-1 flex items-center gap-1.5 font-caption text-[0.6875rem] font-semibold uppercase tracking-wider text-amn-dark;
+  }
+
+  .insight-prose :global(.ptable__row > td[data-label='Best suited to']::before) {
+    content: '\2713  ' attr(data-label);
+    color: #1c8aa6;
+  }
+
+  .insight-prose :global(.ptable__row > td[data-label='Key consideration']::before) {
+    content: '!  ' attr(data-label);
+    color: #d9731a;
+  }
+
+  .insight-prose :global(.ptable__questions) {
+    @apply mt-6 rounded-2xl px-5 py-5 text-white;
+    background: linear-gradient(160deg, #14405f 0%, #0d2b42 100%);
+  }
+
+  .insight-prose :global(.ptable__questions-title) {
+    @apply mb-3 font-headline-bold text-base text-white;
+  }
+
+  .insight-prose :global(.ptable__questions ol) {
+    @apply mb-4 ml-0 list-none space-y-2;
+    counter-reset: q;
+  }
+
+  .insight-prose :global(.ptable__questions li) {
+    @apply flex items-start gap-3 text-sm leading-snug text-white/90;
+    counter-increment: q;
+  }
+
+  .insight-prose :global(.ptable__questions li::before) {
+    content: counter(q);
+    @apply flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-white/15 font-caption text-[0.6875rem] text-white;
+  }
+
+  .insight-prose :global(.ptable__questions-close) {
+    @apply mb-0 border-t border-white/15 pt-3 text-sm font-medium leading-snug text-white;
+  }
+
+  .insight-prose :global(.types-infographic) {
+    @apply block;
+  }
+
+  @media (max-width: 767px) {
+    .insight-prose :global(.ptable-wrap) {
+      display: block;
+    }
+
+    .insight-prose :global(.types-infographic) {
+      display: none;
+    }
+  }
+
   .insight-prose :global(a) {
     @apply text-amn-blue underline-offset-2 transition hover:underline;
   }

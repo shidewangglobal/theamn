@@ -74,6 +74,22 @@ Consider a hotel that increases its paid search budget and sees a significant ri
 
 Looking across these measurement levels helps identify where performance is improving and where the booking journey may be breaking down.
 
+<div class="jflow-img">
+
+![Infographic titled Three levels, one picture. Activity metrics such as impressions, reach, clicks and engagement show whether marketing is reaching people. Behaviour metrics such as website sessions, landing-page engagement, enquiries, booking-engine visits and conversion rate show what guests do next. Business outcomes such as completed bookings, room revenue, average booking value, acquisition cost, direct booking share and net revenue show whether the activity helped the hotel. More traffic is not more bookings, so read across the levels to find where the journey breaks. Agree the intended outcome, the period measured and the indicators of progress before any activity launches.](/images/home/how-to-measure-marketing-performance-levels.jpg)
+
+</div>
+
+<div class="jflow" role="group" aria-label="The three levels of marketing measurement">
+<p class="jflow__label">How to read your marketing data</p>
+<div class="jflow__step" style="--accent:#1c4653"><div class="jflow__head"><span class="jflow__num">1</span><span><span class="jflow__tag">Level one</span><span class="jflow__ch">Activity</span></span></div><div class="jflow__row"><span class="jflow__k">Question</span><p>Is marketing reaching people?</p></div><div class="jflow__row"><span class="jflow__k">Examples</span><p>Impressions, reach, clicks and engagement.</p></div><div class="jflow__row"><span class="jflow__k">What it shows</span><p>How marketing is operating. It does not establish commercial success.</p></div></div>
+<div class="jflow__step" style="--accent:#0079b8"><div class="jflow__head"><span class="jflow__num">2</span><span><span class="jflow__tag">Level two</span><span class="jflow__ch">Behaviour</span></span></div><div class="jflow__row"><span class="jflow__k">Question</span><p>What do guests do next?</p></div><div class="jflow__row"><span class="jflow__k">Examples</span><p>Website sessions, landing-page engagement, enquiries, booking-engine visits and conversion rate.</p></div><div class="jflow__row"><span class="jflow__k">What it shows</span><p>What potential guests do after they interact with a campaign.</p></div></div>
+<div class="jflow__step" style="--accent:#0f2a38"><div class="jflow__head"><span class="jflow__num">3</span><span><span class="jflow__tag">Level three</span><span class="jflow__ch">Business outcomes</span></span></div><div class="jflow__row"><span class="jflow__k">Question</span><p>Did it help the hotel?</p></div><div class="jflow__row"><span class="jflow__k">Examples</span><p>Completed bookings, room revenue, average booking value, acquisition cost, direct booking share and net revenue.</p></div><div class="jflow__row"><span class="jflow__k">What it shows</span><p>Whether the activity contributes to the hotel’s objective.</p></div></div>
+<div class="jflow__panel"><span class="jflow__k">A common trap</span><p class="jflow__big">More traffic is not more bookings</p><p>A rise in paid search traffic points to stronger visibility, but not to whether those visitors book, choose profitable dates or bring new demand.</p></div>
+<div class="jflow__panel jflow__panel--dark"><span class="jflow__k">Read across the levels</span><p class="jflow__big">Find where the journey breaks</p><p>If traffic is strong but booking conversion is weak, review the landing page, pricing or booking process before increasing spend.</p></div>
+<div class="jflow__ask"><p class="jflow__big">Agree before any activity launches</p><ol><li>The intended outcome</li><li>The period being measured</li><li>The indicators that will show progress</li></ol></div>
+</div>
+
 ## Choose metrics that explain performance
 
 A useful marketing report does not need dozens of indicators. It needs a small group of metrics that answer the questions management actually has.

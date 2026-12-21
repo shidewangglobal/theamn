@@ -7,8 +7,8 @@ description: >-
 publishDate: 2026-12-21
 section: Growing brands
 category: Guides
-coverImage: /images/home/performance-marketing-platforms-lobby.jpg
-coverAlt: A marble-floored hotel lobby with gold buttoned-velvet columns and matching armchairs
+coverImage: /images/home/performance-marketing-platforms-resort-pools-aerial.jpg
+coverAlt: Aerial view of a beach resort with lagoon-style pools, thatched pavilions and white guest buildings
 featured: false
 draft: false
 seoTitle: Performance Marketing Platforms for Hotels and Their Cost | The AMN Network

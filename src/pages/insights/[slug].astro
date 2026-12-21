@@ -23,11 +23,7 @@ const Content = markdownContent?.Content;
 const allInsights = await getPublishedInsights();
 const sectionInsights = allInsights
   .filter((item) => item.data.section === data.section)
-  .sort((a, b) =>
-    data.section === 'Growing brands'
-      ? a.data.publishDate.valueOf() - b.data.publishDate.valueOf()
-      : b.data.publishDate.valueOf() - a.data.publishDate.valueOf(),
-  );
+  .sort((a, b) => b.data.publishDate.valueOf() - a.data.publishDate.valueOf());
 const relatedInsights = [
   ...sectionInsights.filter((item) => item.slug !== slug),
   ...allInsights.filter((item) => item.slug !== slug && item.data.section !== data.section),

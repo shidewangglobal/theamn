@@ -82,6 +82,17 @@
   html {
     scroll-behavior: auto; /* Lenis handles smooth scroll */
     overscroll-behavior-x: none;
+    /* iOS ignores overflow-x on body alone, so the page could pan sideways and
+       the centred layout looked shifted left. Clip on html and body both. */
+    overflow-x: hidden;
+    max-width: 100%;
+  }
+
+  @supports (overflow: clip) {
+    html,
+    body {
+      overflow-x: clip;
+    }
   }
 
   html.lenis,

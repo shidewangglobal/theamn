@@ -7,7 +7,8 @@ description: >-
 publishDate: 2026-12-21
 section: Growing brands
 category: Guides
-coverImage: /images/hero-cover.jpeg
+coverImage: /images/home/b2b-demand-generation-long-sales-cycles-resort-approach.jpg
+coverAlt: A palm-lined resort approach with a long fountain leading to the main hotel building
 featured: false
 draft: false
 seoTitle: "B2B Demand Generation Playbook for Long Sales Cycles | The AMN Network"

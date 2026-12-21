@@ -7,7 +7,8 @@ description: >-
 publishDate: 2026-12-21
 section: Growing brands
 category: Guides
-coverImage: /images/hero-cover.jpeg
+coverImage: /images/home/b2b-demand-generation-agency-checklist-curved-hotel.jpg
+coverAlt: A white curved hotel building with layered balconies above a quiet entrance drive
 featured: false
 draft: false
 seoTitle: "B2B Demand Generation Agency Checklist | The AMN Network"

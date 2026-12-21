@@ -67,6 +67,21 @@ Hotels also need to consider their booking engine, property management system an
 
 The right setup is therefore usually a connected group of tools, rather than one application expected to do everything.
 
+<div class="jflow-img">
+
+![Infographic titled Which tool answers which question. Campaign management platforms such as Google Ads and Meta Ads Manager create, manage and optimise advertising but do not give a complete view of hotel profitability. Analytics platforms such as Google Analytics 4 and Google Search Console explain visitor behaviour but depend on accurate tracking. Attribution and reporting platforms, for example HubSpot, connect interactions across channels, with features varying by plan. Hotel systems such as the booking engine, property management and revenue management hold the commercial record that marketing reports need to reflect. Five things worth paying for are reliable conversion tracking, cross-channel reporting, revenue visibility, integration with existing systems and usability.](/images/home/performance-marketing-platforms-tool-map.jpg)
+
+</div>
+
+<div class="jflow" role="group" aria-label="The four types of marketing platform and what each answers">
+<p class="jflow__label">Choosing your tools</p>
+<div class="jflow__step" style="--accent:#1c4653"><div class="jflow__head"><span class="jflow__num">1</span><span><span class="jflow__tag">Type one</span><span class="jflow__ch">Campaign management</span></span></div><div class="jflow__row"><span class="jflow__k">What it does</span><p>Creates, manages and optimises advertising.</p></div><div class="jflow__row"><span class="jflow__k">Examples</span><p>Google Ads and Meta Ads Manager.</p></div><div class="jflow__row"><span class="jflow__k">Limit</span><p>Essential for running activity, but not a complete view of hotel profitability.</p></div></div>
+<div class="jflow__step" style="--accent:#0079b8"><div class="jflow__head"><span class="jflow__num">2</span><span><span class="jflow__tag">Type two</span><span class="jflow__ch">Analytics</span></span></div><div class="jflow__row"><span class="jflow__k">What it does</span><p>Explains visitor behaviour.</p></div><div class="jflow__row"><span class="jflow__k">Examples</span><p>Google Analytics 4 and Google Search Console.</p></div><div class="jflow__row"><span class="jflow__k">Limit</span><p>Only as accurate as the tracking set-up.</p></div></div>
+<div class="jflow__step" style="--accent:#0f2a38"><div class="jflow__head"><span class="jflow__num">3</span><span><span class="jflow__tag">Type three</span><span class="jflow__ch">Attribution and reporting</span></span></div><div class="jflow__row"><span class="jflow__k">What it does</span><p>Connects interactions across channels.</p></div><div class="jflow__row"><span class="jflow__k">Example</span><p>HubSpot.</p></div><div class="jflow__row"><span class="jflow__k">Limit</span><p>Features vary by plan.</p></div></div>
+<div class="jflow__step" style="--accent:#1c4653"><div class="jflow__head"><span class="jflow__num">4</span><span><span class="jflow__tag">Type four</span><span class="jflow__ch">Hotel systems</span></span></div><div class="jflow__row"><span class="jflow__k">What they hold</span><p>The commercial record.</p></div><div class="jflow__row"><span class="jflow__k">Examples</span><p>Booking engine, property management and revenue management.</p></div><div class="jflow__row"><span class="jflow__k">Limit</span><p>Not marketing platforms, but their data must be reflected in marketing reports.</p></div></div>
+<div class="jflow__ask"><p class="jflow__big">Five things worth paying for</p><ol><li>Reliable conversion tracking, tested rather than assumed</li><li>Cross-channel reporting that does not treat any one platform as final</li><li>Revenue visibility: value, cancellations and stay dates</li><li>Integration with the hotel’s existing systems</li><li>Reports decision-makers can read without a specialist</li></ol></div>
+</div>
+
 ## What should a hotel look for?
 
 The features worth paying for depend on the hotel's size, marketing activity and internal capabilities. However, several requirements deserve attention.

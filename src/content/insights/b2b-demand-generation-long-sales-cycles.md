@@ -65,6 +65,21 @@ Before planning content or media, map the people involved in the purchase and th
 
 This gives marketing a more useful foundation than simply assigning a campaign to each month. It allows the business to develop communication around the decisions buyers actually need to make.
 
+<div class="jflow-img">
+
+![Infographic titled Stay useful while buyers decide. An operational manager identifies the problem and needs content on industry challenges, operational problems and market changes. A department head assesses possible solutions and needs comparisons between approaches, practical examples and implementation requirements. Finance and leadership review the business case and need a concise case, pricing considerations and evidence of business value. Avoid treating every contact as ready to talk, because an immediate sales pitch can create friction. Measure across audience engagement, lead and account progression and commercial outcomes rather than lead volume alone.](/images/home/b2b-demand-generation-long-sales-cycles-buying-journey.jpg)
+
+</div>
+
+<div class="jflow" role="group" aria-label="Who needs what across a long B2B sales cycle">
+<p class="jflow__label">The buying journey</p>
+<div class="jflow__step" style="--accent:#1c4653"><div class="jflow__head"><span class="jflow__num">1</span><span><span class="jflow__tag">Stage one</span><span class="jflow__ch">Operational manager</span></span></div><div class="jflow__row"><span class="jflow__k">Role</span><p>Identifies the problem.</p></div><div class="jflow__row"><span class="jflow__k">Needs</span><p>Content on industry challenges, common operational problems and changes in the market.</p></div></div>
+<div class="jflow__step" style="--accent:#0079b8"><div class="jflow__head"><span class="jflow__num">2</span><span><span class="jflow__tag">Stage two</span><span class="jflow__ch">Department head</span></span></div><div class="jflow__row"><span class="jflow__k">Role</span><p>Assesses possible solutions.</p></div><div class="jflow__row"><span class="jflow__k">Needs</span><p>Comparisons between approaches, practical examples and implementation requirements.</p></div></div>
+<div class="jflow__step" style="--accent:#0f2a38"><div class="jflow__head"><span class="jflow__num">3</span><span><span class="jflow__tag">Stage three</span><span class="jflow__ch">Finance and leadership</span></span></div><div class="jflow__row"><span class="jflow__k">Role</span><p>Review the business case.</p></div><div class="jflow__row"><span class="jflow__k">Needs</span><p>A concise business case, pricing considerations and evidence of business value.</p></div></div>
+<div class="jflow__panel"><span class="jflow__k">Avoid this mistake</span><p class="jflow__big">Treating every contact as ready to talk</p><p>Someone who downloads a guide may simply be researching a problem. An immediate sales pitch can create friction rather than progress.</p></div>
+<div class="jflow__panel jflow__panel--dark"><span class="jflow__k">Measure across stages</span><p class="jflow__big">Look beyond lead volume</p><p>Audience engagement, lead and account progression, and commercial outcomes. A campaign may bring fewer enquiries than expected yet reach the right organisations and influence deals that develop later.</p></div>
+</div>
+
 ## Build Content That Helps Buyers Make Progress
 
 In a long buying journey, content should do more than attract attention. It should help prospects understand their situation and evaluate possible solutions.

@@ -65,6 +65,19 @@ A lead generation campaign could then invite those planners to request a tailore
 
 Neither activity replaces the other. They perform different jobs.
 
+<div class="jflow-img">
+
+![Infographic titled Demand or lead generation. Demand generation builds awareness, understanding and interest through useful content, social channels, industry partners and targeted advertising, and should be prioritised when the right audience does not know the business, understand the offer or have a reason to consider it. Lead generation identifies and follows up interest through contact forms, consultation requests, event registrations and tailored proposals, and should be prioritised when interest exists but is not turning into meaningful conversations. To decide which comes first, ask whether the right audience knows the business, whether they understand what makes the offer different, and whether existing interest is becoming sales conversations.](/images/home/demand-generation-vs-lead-generation-two-jobs.jpg)
+
+</div>
+
+<div class="jflow" role="group" aria-label="Demand generation compared with lead generation">
+<p class="jflow__label">Two different jobs</p>
+<div class="jflow__step" style="--accent:#1c4653"><div class="jflow__head"><span class="jflow__num">1</span><span><span class="jflow__tag">Job one</span><span class="jflow__ch">Demand generation</span></span></div><div class="jflow__row"><span class="jflow__k">What it does</span><p>Builds awareness, understanding and interest, so the right audience recognises a problem and sees why a business may be worth considering.</p></div><div class="jflow__row"><span class="jflow__k">Examples</span><p>Useful content, social channels, industry partners and targeted advertising.</p></div><div class="jflow__row"><span class="jflow__k">Prioritise it when</span><p>The right audience does not know your business, understand your offer or have a reason to consider it.</p></div></div>
+<div class="jflow__step" style="--accent:#0079b8"><div class="jflow__head"><span class="jflow__num">2</span><span><span class="jflow__tag">Job two</span><span class="jflow__ch">Lead generation</span></span></div><div class="jflow__row"><span class="jflow__k">What it does</span><p>Gives the business a way to identify people who have shown interest and to continue the conversation with them.</p></div><div class="jflow__row"><span class="jflow__k">Examples</span><p>Contact forms, consultation requests, event registrations and tailored proposals.</p></div><div class="jflow__row"><span class="jflow__k">Prioritise it when</span><p>Interest already exists but is not turning into meaningful conversations.</p></div></div>
+<div class="jflow__ask"><p class="jflow__big">Which one comes first?</p><ol><li>Does the right audience know your business?</li><li>Do they understand what makes your offer different?</li><li>Is existing interest becoming sales conversations?</li></ol></div>
+</div>
+
 ## Why Lead Generation Alone Can Become Expensive
 
 Lead generation is attractive because its results are relatively easy to count. A campaign produces enquiries, registrations or contact details, giving the marketing team something tangible to report.

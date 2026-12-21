@@ -7,7 +7,7 @@ const insights = await getPublishedInsights();
 
 const growingBrands = insights
   .filter((entry) => entry.data.section === 'Growing brands')
-  .sort((a, b) => a.data.publishDate.valueOf() - b.data.publishDate.valueOf());
+  .sort((a, b) => b.data.publishDate.valueOf() - a.data.publishDate.valueOf());
 
 const seoInsights = insights.filter((entry) => entry.data.section !== 'Growing brands');
 

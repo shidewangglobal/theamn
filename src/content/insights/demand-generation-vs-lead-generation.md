@@ -7,7 +7,8 @@ description: >-
 publishDate: 2026-12-21
 section: Growing brands
 category: Q&A
-coverImage: /images/hero-cover.jpeg
+coverImage: /images/home/demand-generation-vs-lead-generation-banquet-hall.jpg
+coverAlt: A hotel banquet hall with crystal chandeliers and round tables set for a corporate event
 featured: false
 draft: false
 seoTitle: "Demand Generation vs Lead Generation: Which First? | The AMN Network"

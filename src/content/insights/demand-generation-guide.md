@@ -7,7 +7,8 @@ description: >-
 publishDate: 2026-12-21
 section: Growing brands
 category: Guides
-coverImage: /images/hero-cover.jpeg
+coverImage: /images/home/demand-generation-guide-resort-gardens.jpg
+coverAlt: A white multi-storey resort hotel behind landscaped gardens and still reflecting pools
 featured: false
 draft: false
 seoTitle: Demand Generation Guide for Growing Brands | The AMN Network

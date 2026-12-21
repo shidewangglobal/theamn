@@ -7,8 +7,8 @@ description: >-
 publishDate: 2026-12-21
 section: Growing brands
 category: Insights
-coverImage: /images/home/how-to-measure-marketing-performance-gold-reception.jpg
-coverAlt: A hotel reception desk clad in brushed brass with a marble top, an orchid and a pale blue abstract painting behind it
+coverImage: /images/home/how-to-measure-marketing-performance-domed-hotel.jpg
+coverAlt: A pink and white domed luxury hotel with colonnaded terraces against a turquoise sky
 featured: false
 draft: false
 seoTitle: How to Measure Hotel Marketing Performance | The AMN Network

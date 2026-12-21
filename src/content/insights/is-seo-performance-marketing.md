@@ -7,7 +7,8 @@ description: >-
 publishDate: 2026-12-21
 section: SEO
 category: Q&A
-coverImage: /images/hero-cover.jpeg
+coverImage: /images/home/is-seo-performance-marketing-resort-sunlight.jpg
+coverAlt: Sand-coloured resort buildings with arched balconies and clipped hedges lit by low golden sunlight
 featured: false
 draft: false
 seoTitle: Is SEO Performance Marketing? A Hotel Guide | The AMN Network

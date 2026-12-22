@@ -515,7 +515,7 @@ const jsonLd = {
   }
 
   .insight-aside__inner {
-    @apply flex flex-col gap-4 lg:sticky lg:top-24;
+    @apply flex flex-col gap-4;
   }
 
   .insight-aside-card {
@@ -932,11 +932,6 @@ const jsonLd = {
   .insight-faq__details[open] .insight-faq__icon::after {
     transform: translate(-50%, -50%) rotate(0deg);
     opacity: 0;
-  }
-
-  .insight-aside__inner {
-    @apply lg:max-h-[calc(100vh-7rem)] lg:overflow-y-auto;
-    scrollbar-width: thin;
   }
 
   .insight-aside-card--share {

@@ -46,6 +46,22 @@ A [demand generation](/insights/demand-generation-guide) strategy gives marketin
 
 Here are five steps to build a more coherent approach.
 
+<div class="jflow-img">
+
+![Infographic titled Five steps, one system. Each step informs the next, so campaigns become easier to plan, evaluate and improve. Audience and opportunity: Decide: Who you want to attract, why they would buy and what the commercial priority is. What buyers need to know: Decide: The questions and objections that shape trust and the next step. A role for each channel: Decide: What each channel is for, and fund it by its expected contribution. Connect with sales: Decide: What counts as a meaningful lead and when to follow up personally. Measure and improve: Decide: Which signals to track, from reach to pipeline and revenue contribution. Then feed it back Use each review to adjust the audience, content, next steps and follow-up.](/images/home/demand-generation-strategy-five-steps.jpg)
+
+</div>
+
+<div class="jflow" role="group" aria-label="Five steps of a demand generation strategy">
+<p class="jflow__label">The five steps</p>
+<div class="jflow__step" style="--accent:#1c4653"><div class="jflow__head"><span class="jflow__num">1</span><span><span class="jflow__tag">Step 1</span><span class="jflow__ch">Audience and opportunity</span></span></div><div class="jflow__row"><span class="jflow__k">Decide</span><p>Who you want to attract, why they would buy and what the commercial priority is.</p></div></div>
+<div class="jflow__step" style="--accent:#0079b8"><div class="jflow__head"><span class="jflow__num">2</span><span><span class="jflow__tag">Step 2</span><span class="jflow__ch">What buyers need to know</span></span></div><div class="jflow__row"><span class="jflow__k">Decide</span><p>The questions and objections that shape trust and the next step.</p></div></div>
+<div class="jflow__step" style="--accent:#1c4653"><div class="jflow__head"><span class="jflow__num">3</span><span><span class="jflow__tag">Step 3</span><span class="jflow__ch">A role for each channel</span></span></div><div class="jflow__row"><span class="jflow__k">Decide</span><p>What each channel is for, and fund it by its expected contribution.</p></div></div>
+<div class="jflow__step" style="--accent:#0079b8"><div class="jflow__head"><span class="jflow__num">4</span><span><span class="jflow__tag">Step 4</span><span class="jflow__ch">Connect with sales</span></span></div><div class="jflow__row"><span class="jflow__k">Decide</span><p>What counts as a meaningful lead and when to follow up personally.</p></div></div>
+<div class="jflow__step" style="--accent:#1c4653"><div class="jflow__head"><span class="jflow__num">5</span><span><span class="jflow__tag">Step 5</span><span class="jflow__ch">Measure and improve</span></span></div><div class="jflow__row"><span class="jflow__k">Decide</span><p>Which signals to track, from reach to pipeline and revenue contribution.</p></div></div>
+<div class="jflow__panel jflow__panel--dark"><p class="jflow__big">Then feed it back</p><p>Use each review to adjust the audience, content, next steps and follow-up.</p></div>
+</div>
+
 ## 1. Define the Audience and the Commercial Opportunity
 
 The starting point is not choosing channels. It is understanding which customers the business wants to attract and why they would consider buying.

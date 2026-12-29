@@ -61,9 +61,9 @@ faqs:
       campaigns changed from what would have happened anyway.
 ---
 
-A hotel owner reviewing proposals from several performance marketing agencies will often find familiar promises: more direct bookings, lower acquisition costs and better returns from advertising. Most proposals will also include a similar selection of channels, reporting dashboards and campaign plans. On paper, the agencies may look remarkably alike. The differences become clearer when you look at how each one gets paid, what it considers a successful result and how much control the hotel retains over its own marketing data.
+A hotel owner reviewing proposals from [several performance marketing agencies](/insights/best-performance-marketing-agencies) will often find familiar promises: more direct bookings, lower acquisition costs and better returns from advertising. Most proposals will also include a similar selection of channels, reporting dashboards and campaign plans. On paper, the agencies may look remarkably alike. The differences become clearer when you look at how each one gets paid, what it considers a successful result and how much control the hotel retains over its own marketing data.
 
-These details deserve as much attention as the agency's experience or proposed strategy. Once a campaign is running, they influence the decisions being made every month, from how much to spend on advertising to which bookings count as a success.
+These details deserve as much attention as the agency's experience or proposed strategy. Once a campaign is running, they influence the decisions being made every month, from how much to spend on advertising to which bookings count as a success. For the day-to-day work itself, see [what a digital performance marketing agency should deliver](/insights/digital-performance-marketing-agency).
 
 ## Start with the commercial arrangement
 

@@ -88,7 +88,7 @@ The features worth paying for depend on the hotel's size, marketing activity and
 
 Reliable conversion tracking is the foundation. The platform should help identify meaningful actions, such as booking-engine visits, completed reservations and qualified enquiries. Tracking should be tested rather than simply assumed to work.
 
-Cross-channel reporting becomes important when a hotel invests across search, social, metasearch and email. Management needs to understand how the channels contribute to demand without treating every platform's attribution report as the definitive answer.
+Cross-channel reporting becomes important when a hotel [invests across search, social, metasearch and email](/insights/performance-marketing-channels). Management needs to understand how the channels contribute to demand without treating every platform's attribution report as the definitive answer.
 
 Revenue visibility is particularly important for hospitality. A booking is not automatically a profitable booking. Ideally, marketing data can be connected with reservation value, cancellations, stay dates and relevant distribution costs.
 

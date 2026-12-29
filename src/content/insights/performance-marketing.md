@@ -76,7 +76,7 @@ These missed opportunities rarely appear as failures in the advertising report. 
 
 For a hotel, performance marketing should move specific audiences towards profitable direct stays or qualified enquiries, then measure the revenue the property would not otherwise have received. That means looking beyond cost per click and platform-attributed bookings to include commission, discounts and cancellations.
 
-The right balance depends on the property. A hotel with a strong name and many returning guests may get more from email and CRM than from a larger media budget. Much of its demand already exists; the opportunity is to keep those guests booking direct. A newer property needs paid acquisition to reach people who have yet to discover it. An OTA listing may provide initial visibility, provided the hotel gives guests a reason to book direct next time. Each channel has a different role, and the budget should reflect that.
+The right balance depends on the property. A hotel with a strong name and many returning guests may get more from email and CRM than from a larger media budget. Much of its demand already exists; the opportunity is to keep those guests booking direct. A newer property needs paid acquisition to reach people who have yet to discover it. An OTA listing may provide initial visibility, provided the hotel gives guests a reason to book direct next time. [Each channel has a different role](/insights/performance-marketing-channels), and the budget should reflect that.
 
 A single benchmark rarely tells the whole story. A campaign that works for an established resort may be a poor model for a new retreat with a longer consideration period and more enquiry-led bookings. Budgets should reflect the property's position, booking journey and commercial priorities.
 
@@ -88,7 +88,7 @@ Before increasing spend, review what happens after the click: does the landing p
 
 ## Where a growth partner fits
 
-Bringing acquisition, CRM, creative, website conversion and analytics together takes several skills. Many hotels work with external partners, but the commercial arrangement matters. An agency retainer pays for an agreed scope, while an investor usually provides capital for an ownership stake. Neither necessarily brings growth execution and the hotel's revenue objectives together.
+Bringing [acquisition, CRM, creative, website conversion and analytics](/insights/performance-marketing-services) together takes several skills. Many hotels work with [external partners](/insights/performance-marketing-companies), but the commercial arrangement matters. An agency retainer pays for an agreed scope, while an investor usually provides capital for an ownership stake. Neither necessarily brings growth execution and the hotel's revenue objectives together.
 
 The AMN Network approaches this through a growth partnership with founders of original, premium brands in hospitality and travel, wellness and experiences. The model brings commercial planning, investment and execution together in three stages.
 

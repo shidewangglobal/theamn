@@ -4,7 +4,7 @@ titleEmphasis: Worked and Why
 description: >-
   Four illustrative campaign structures, from education and target accounts to
   events and nurturing, and the thinking that makes each one commercially useful.
-publishDate: 2026-12-29
+publishDate: 2026-12-24
 section: Growing brands
 category: Guides
 coverImage: /images/home/santorini.jpg

@@ -4,7 +4,7 @@ titleEmphasis: More Direct Bookings
 description: >-
   A full hotel can still depend too heavily on booking platforms. A practical
   guide to guests, brand, website, channels and measurement for owners.
-publishDate: 2026-12-29
+publishDate: 2026-12-25
 section: Growing brands
 category: Guides
 coverImage: /images/home/focus-wellness.jpg

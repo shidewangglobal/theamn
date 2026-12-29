@@ -4,7 +4,7 @@ titleEmphasis: Guests Back
 description: >-
   Attracting a guest is one achievement, earning a return visit is another. How
   experience, relationships and reputation bring people back.
-publishDate: 2026-12-29
+publishDate: 2026-12-26
 section: Growing brands
 category: Guides
 coverImage: /images/home/focus-dining.jpg

@@ -4,7 +4,7 @@ titleEmphasis: In-House Team
 description: >-
   Build a demand generation team or work with an agency? Compare capability, cost
   and control before you decide, including the hybrid option in between.
-publishDate: 2026-12-29
+publishDate: 2026-12-23
 section: Growing brands
 category: Guides
 coverImage: /images/home/alpine-lake.jpg

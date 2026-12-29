@@ -4,7 +4,7 @@ titleEmphasis: Which You Need First
 description: >-
   Demand generation and lead generation do different jobs. See how they differ,
   when each deserves priority and how they work together.
-publishDate: 2026-12-21
+publishDate: 2026-12-22
 section: Growing brands
 category: Q&A
 coverImage: /images/home/demand-generation-vs-lead-generation-banquet-hall.jpg

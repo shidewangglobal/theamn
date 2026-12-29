@@ -4,7 +4,7 @@ titleEmphasis: Brands Ready to Grow
 description: >-
   Growth starts before someone is ready to buy. Learn what demand generation
   involves, how to measure it and how it connects with lead generation.
-publishDate: 2026-12-21
+publishDate: 2026-12-22
 section: Growing brands
 category: Guides
 coverImage: /images/home/demand-generation-guide-resort-gardens.jpg

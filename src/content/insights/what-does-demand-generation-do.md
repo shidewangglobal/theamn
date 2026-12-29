@@ -4,7 +4,7 @@ titleEmphasis: for a Business
 description: >-
   A strong offer can still struggle if too few people know it. See what demand
   generation contributes, from awareness to better informed enquiries.
-publishDate: 2026-12-29
+publishDate: 2026-12-25
 section: Growing brands
 category: Guides
 coverImage: /images/home/belief-desert.jpg

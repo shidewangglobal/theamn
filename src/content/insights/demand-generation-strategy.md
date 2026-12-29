@@ -4,7 +4,7 @@ titleEmphasis: Five Steps
 description: >-
   Activity across many channels is not the same as a strategy. Five steps to
   connect audience, content, channels, sales and measurement.
-publishDate: 2026-12-29
+publishDate: 2026-12-23
 section: Growing brands
 category: Guides
 coverImage: /images/home/kyoto-zen.jpg

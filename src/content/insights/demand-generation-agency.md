@@ -105,6 +105,20 @@ A hybrid model combines internal commercial knowledge with external specialist c
 
 This arrangement can evolve. As the business grows and learns which activities require constant attention, it can bring selected responsibilities in-house without losing the benefits of external support.
 
+<div class="jflow-img">
+
+![Infographic titled Agency or in-house?. Neither is automatically better. The choice depends on stage of growth, existing skills, speed and control. Agency: Choose it when: You need specialist skills quickly, have limited resources or are still testing the model. You gain: Several capabilities without hiring each role, plus an outside view. Watch for: Weak access to sales and product, and costs billed outside the fee. In-house team: Choose it when: Demand generation is continuous, strategic and large enough for dedicated roles. You gain: Closeness to sales and customers, direct control and knowledge that stays. Watch for: Recruitment time, the cost of several specialists and roles left underused. Hybrid: Choose it when: You want to keep commercial knowledge inside and add skills or capacity. You gain: Ownership of positioning and priorities, with support for execution. Watch for: Unclear division of who sets strategy, approves and reports. Compare the total cost Set salaries, recruitment, software and management time against the fee, media spend and extra charges.](/images/home/demand-generation-agency-three-models.jpg)
+
+</div>
+
+<div class="jflow" role="group" aria-label="Agency, in-house and hybrid models compared">
+<p class="jflow__label">Choosing a model</p>
+<div class="jflow__step" style="--accent:#1c4653"><div class="jflow__head"><span class="jflow__num">1</span><span><span class="jflow__tag">Outside specialists</span><span class="jflow__ch">Agency</span></span></div><div class="jflow__row"><span class="jflow__k">Choose it when</span><p>You need specialist skills quickly, have limited resources or are still testing the model.</p></div><div class="jflow__row"><span class="jflow__k">You gain</span><p>Several capabilities without hiring each role, plus an outside view.</p></div><div class="jflow__row"><span class="jflow__k">Watch for</span><p>Weak access to sales and product, and costs billed outside the fee.</p></div></div>
+<div class="jflow__step" style="--accent:#0079b8"><div class="jflow__head"><span class="jflow__num">2</span><span><span class="jflow__tag">Your own people</span><span class="jflow__ch">In-house team</span></span></div><div class="jflow__row"><span class="jflow__k">Choose it when</span><p>Demand generation is continuous, strategic and large enough for dedicated roles.</p></div><div class="jflow__row"><span class="jflow__k">You gain</span><p>Closeness to sales and customers, direct control and knowledge that stays.</p></div><div class="jflow__row"><span class="jflow__k">Watch for</span><p>Recruitment time, the cost of several specialists and roles left underused.</p></div></div>
+<div class="jflow__step" style="--accent:#1c4653"><div class="jflow__head"><span class="jflow__num">3</span><span><span class="jflow__tag">A mix of both</span><span class="jflow__ch">Hybrid</span></span></div><div class="jflow__row"><span class="jflow__k">Choose it when</span><p>You want to keep commercial knowledge inside and add skills or capacity.</p></div><div class="jflow__row"><span class="jflow__k">You gain</span><p>Ownership of positioning and priorities, with support for execution.</p></div><div class="jflow__row"><span class="jflow__k">Watch for</span><p>Unclear division of who sets strategy, approves and reports.</p></div></div>
+<div class="jflow__panel jflow__panel--dark"><p class="jflow__big">Compare the total cost</p><p>Set salaries, recruitment, software and management time against the fee, media spend and extra charges.</p></div>
+</div>
+
 ## Make the Decision Around the Capability You Need
 
 The decision between a demand generation agency and an in-house team should begin with an honest assessment of what the business needs to accomplish and what it can realistically manage today.

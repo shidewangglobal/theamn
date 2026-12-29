@@ -110,6 +110,23 @@ These measures should be considered alongside occupancy, booking pace and revenu
 
 Attribution also requires care. A booking credited to a particular advertisement may have involved several other interactions, and some guests may have booked without seeing the advertisement at all.
 
+<div class="jflow-img">
+
+![Infographic titled One guest journey, six foundations. Guests may search, visit, compare and return before booking. Each part should tell the same story. Website: Its job: Answers guest questions and makes booking easy. Search: Its job: Helps the property appear in organic, local and paid results. Social media: Its job: Shows what a stay might feel like, and listens. OTAs and metasearch: Its job: Extends reach and lets travellers compare rates. Email and guest data: Its job: Keeps the relationship going before and after a stay. Measurement: Its job: Shows direct revenue, conversion, cost and net contribution. Where to start With the business problem and the biggest gap, not the latest trend.](/images/home/hotel-digital-marketing-digital-foundations.jpg)
+
+</div>
+
+<div class="jflow" role="group" aria-label="Six foundations of hotel digital marketing and the job of each">
+<p class="jflow__label">The digital foundations</p>
+<div class="jflow__step" style="--accent:#1c4653"><div class="jflow__head"><span class="jflow__num">1</span><span><span class="jflow__tag">Foundation 1</span><span class="jflow__ch">Website</span></span></div><div class="jflow__row"><span class="jflow__k">Its job</span><p>Answers guest questions and makes booking easy.</p></div></div>
+<div class="jflow__step" style="--accent:#0079b8"><div class="jflow__head"><span class="jflow__num">2</span><span><span class="jflow__tag">Foundation 2</span><span class="jflow__ch">Search</span></span></div><div class="jflow__row"><span class="jflow__k">Its job</span><p>Helps the property appear in organic, local and paid results.</p></div></div>
+<div class="jflow__step" style="--accent:#1c4653"><div class="jflow__head"><span class="jflow__num">3</span><span><span class="jflow__tag">Foundation 3</span><span class="jflow__ch">Social media</span></span></div><div class="jflow__row"><span class="jflow__k">Its job</span><p>Shows what a stay might feel like, and listens.</p></div></div>
+<div class="jflow__step" style="--accent:#0079b8"><div class="jflow__head"><span class="jflow__num">4</span><span><span class="jflow__tag">Foundation 4</span><span class="jflow__ch">OTAs and metasearch</span></span></div><div class="jflow__row"><span class="jflow__k">Its job</span><p>Extends reach and lets travellers compare rates.</p></div></div>
+<div class="jflow__step" style="--accent:#1c4653"><div class="jflow__head"><span class="jflow__num">5</span><span><span class="jflow__tag">Foundation 5</span><span class="jflow__ch">Email and guest data</span></span></div><div class="jflow__row"><span class="jflow__k">Its job</span><p>Keeps the relationship going before and after a stay.</p></div></div>
+<div class="jflow__step" style="--accent:#0079b8"><div class="jflow__head"><span class="jflow__num">6</span><span><span class="jflow__tag">Foundation 6</span><span class="jflow__ch">Measurement</span></span></div><div class="jflow__row"><span class="jflow__k">Its job</span><p>Shows direct revenue, conversion, cost and net contribution.</p></div></div>
+<div class="jflow__panel jflow__panel--dark"><p class="jflow__big">Where to start</p><p>With the business problem and the biggest gap, not the latest trend.</p></div>
+</div>
+
 ## Make the foundations work together
 
 Hotels do not need to invest equally in every digital channel. They need to understand which capabilities are essential, where the current gaps are and which improvements are most likely to support their commercial priorities.

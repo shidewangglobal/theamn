@@ -4,7 +4,7 @@ titleEmphasis: Before You Sign
 description: >-
   A service list will not show whether an agency can create demand. Use this
   six-point checklist to test its thinking before you sign a contract.
-publishDate: 2026-12-21
+publishDate: 2026-12-22
 section: Growing brands
 category: Guides
 coverImage: /images/home/b2b-demand-generation-agency-checklist-curved-hotel.jpg

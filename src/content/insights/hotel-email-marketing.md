@@ -4,7 +4,7 @@ titleEmphasis: Direct Bookings
 description: >-
   Email keeps a hotel in touch with people who already showed interest. How to
   segment, time and measure messages that lead to direct and repeat bookings.
-publishDate: 2026-12-29
+publishDate: 2026-12-26
 section: Growing brands
 category: Guides
 coverImage: /images/property-exterior-02.jpg

@@ -4,7 +4,7 @@ titleEmphasis: That Still Work
 description: >-
   Platforms change, the fundamentals of creating demand last longer. The
   practices worth doing with more discipline, from audience to measurement.
-publishDate: 2026-12-29
+publishDate: 2026-12-24
 section: Growing brands
 category: Guides
 coverImage: /images/home/morocco.jpg

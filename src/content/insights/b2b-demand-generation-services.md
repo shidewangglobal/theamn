@@ -4,7 +4,7 @@ titleEmphasis: What They Cost
 description: >-
   Proposals for demand generation can be hard to compare. Here is what the
   services include, what drives the cost and what to ask before approving a budget.
-publishDate: 2026-12-29
+publishDate: 2026-12-24
 section: Growing brands
 category: Guides
 coverImage: /images/home/villa.jpg

@@ -4,7 +4,7 @@ titleEmphasis: Long Sales Cycles
 description: >-
   When buyers take months to decide, silence is not disinterest. See how to map
   the buying journey, nurture interest and measure progress beyond lead volume.
-publishDate: 2026-12-21
+publishDate: 2026-12-23
 section: Growing brands
 category: Guides
 coverImage: /images/home/b2b-demand-generation-long-sales-cycles-resort-approach.jpg

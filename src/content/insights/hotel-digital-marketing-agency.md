@@ -4,11 +4,11 @@ titleEmphasis: Independent Properties
 description: >-
   Independent hotels need reach and expertise without a full in-house team. How
   to choose an agency on scope, measurement, fees, ownership and fit.
-publishDate: 2026-12-29
+publishDate: 2026-12-27
 section: Growing brands
 category: Guides
-coverImage: /images/home/hotel-digital-marketing-agency-resort.jpg
-coverAlt: Five people meditating on a wooden deck facing the sea at sunrise
+coverImage: /images/home/hotel-digital-marketing-agency-lobby.jpg
+coverAlt: A bright modern hotel lobby with a reception desk and seating
 featured: false
 draft: false
 seoTitle: "Hotel Digital Marketing Agency Guide for Independent Properties"

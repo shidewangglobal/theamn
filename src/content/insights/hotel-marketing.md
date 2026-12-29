@@ -119,6 +119,23 @@ Results should also be considered in context. A campaign that produces more book
 
 Marketing decisions should therefore reflect occupancy forecasts, booking pace, available inventory and the hotel's revenue strategy.
 
+<div class="jflow-img">
+
+![Infographic titled Marketing is part of the plan. Consider marketing alongside distribution, pricing, guest experience and revenue strategy. Target guests: Ask: Who is the property trying to reach, and how do they decide? Brand: Ask: What credible reason do guests have to choose this hotel? Website: Ask: Can a visitor decide and book without friction? Distribution: Ask: What role does each channel play, and at what cost? Content and relationships: Ask: What helps guests plan, book and return? Measurement: Ask: What does the activity contribute to the business? Keep in view Occupancy forecasts, booking pace, available inventory and revenue strategy.](/images/home/hotel-marketing-commercial-plan.jpg)
+
+</div>
+
+<div class="jflow" role="group" aria-label="Six parts of hotel marketing and the question each answers">
+<p class="jflow__label">The commercial plan</p>
+<div class="jflow__step" style="--accent:#1c4653"><div class="jflow__head"><span class="jflow__num">1</span><span><span class="jflow__tag">Part 1</span><span class="jflow__ch">Target guests</span></span></div><div class="jflow__row"><span class="jflow__k">Ask</span><p>Who is the property trying to reach, and how do they decide?</p></div></div>
+<div class="jflow__step" style="--accent:#0079b8"><div class="jflow__head"><span class="jflow__num">2</span><span><span class="jflow__tag">Part 2</span><span class="jflow__ch">Brand</span></span></div><div class="jflow__row"><span class="jflow__k">Ask</span><p>What credible reason do guests have to choose this hotel?</p></div></div>
+<div class="jflow__step" style="--accent:#1c4653"><div class="jflow__head"><span class="jflow__num">3</span><span><span class="jflow__tag">Part 3</span><span class="jflow__ch">Website</span></span></div><div class="jflow__row"><span class="jflow__k">Ask</span><p>Can a visitor decide and book without friction?</p></div></div>
+<div class="jflow__step" style="--accent:#0079b8"><div class="jflow__head"><span class="jflow__num">4</span><span><span class="jflow__tag">Part 4</span><span class="jflow__ch">Distribution</span></span></div><div class="jflow__row"><span class="jflow__k">Ask</span><p>What role does each channel play, and at what cost?</p></div></div>
+<div class="jflow__step" style="--accent:#1c4653"><div class="jflow__head"><span class="jflow__num">5</span><span><span class="jflow__tag">Part 5</span><span class="jflow__ch">Content and relationships</span></span></div><div class="jflow__row"><span class="jflow__k">Ask</span><p>What helps guests plan, book and return?</p></div></div>
+<div class="jflow__step" style="--accent:#0079b8"><div class="jflow__head"><span class="jflow__num">6</span><span><span class="jflow__tag">Part 6</span><span class="jflow__ch">Measurement</span></span></div><div class="jflow__row"><span class="jflow__k">Ask</span><p>What does the activity contribute to the business?</p></div></div>
+<div class="jflow__panel jflow__panel--dark"><p class="jflow__big">Keep in view</p><p>Occupancy forecasts, booking pace, available inventory and revenue strategy.</p></div>
+</div>
+
 ## Connect marketing to the way the hotel operates
 
 The strongest hotel marketing does not sit apart from the business. It reflects the property's positioning, responds to demand and supports the guest experience the operation can consistently deliver.

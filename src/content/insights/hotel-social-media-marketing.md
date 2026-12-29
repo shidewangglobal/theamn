@@ -109,6 +109,23 @@ Visual platforms can be useful for communicating atmosphere and experiences. Sho
 
 Consistency is more valuable than activity for its own sake. A smaller number of well-managed channels can create a stronger impression than several neglected profiles.
 
+<div class="jflow-img">
+
+![Infographic titled Every post, a purpose. Looking good is not enough. Help guests picture the stay and take the next step. The stay, in sequence: Example: Arrival, the view, breakfast, then something nearby. Job: Shows what to expect. Guest motivations: Example: Family days, couples’ dining, business essentials. Job: Makes the hotel relevant. People and stories: Example: A chef and a seasonal ingredient. Job: Reveals what is distinctive. Guest content and reviews: Example: Shared moments, used with permission. Job: Reduces uncertainty. Offers and packages: Example: Seasonal dates linked to a clear page. Job: Turns interest into action. Answers and replies: Example: Rates, facilities and location. Job: Removes reasons to delay. Measure more than likes Referral traffic, enquiries, campaign conversions and revenue where tracking allows.](/images/home/hotel-social-media-marketing-content-jobs.jpg)
+
+</div>
+
+<div class="jflow" role="group" aria-label="Six kinds of hotel social media content and the job of each">
+<p class="jflow__label">Content with a job</p>
+<div class="jflow__step" style="--accent:#1c4653"><div class="jflow__head"><span class="jflow__num">1</span><span><span class="jflow__tag">Type 1</span><span class="jflow__ch">The stay, in sequence</span></span></div><div class="jflow__row"><span class="jflow__k">Example</span><p>Arrival, the view, breakfast, then something nearby.</p></div><div class="jflow__row"><span class="jflow__k">Job</span><p>Shows what to expect.</p></div></div>
+<div class="jflow__step" style="--accent:#0079b8"><div class="jflow__head"><span class="jflow__num">2</span><span><span class="jflow__tag">Type 2</span><span class="jflow__ch">Guest motivations</span></span></div><div class="jflow__row"><span class="jflow__k">Example</span><p>Family days, couples’ dining, business essentials.</p></div><div class="jflow__row"><span class="jflow__k">Job</span><p>Makes the hotel relevant.</p></div></div>
+<div class="jflow__step" style="--accent:#1c4653"><div class="jflow__head"><span class="jflow__num">3</span><span><span class="jflow__tag">Type 3</span><span class="jflow__ch">People and stories</span></span></div><div class="jflow__row"><span class="jflow__k">Example</span><p>A chef and a seasonal ingredient.</p></div><div class="jflow__row"><span class="jflow__k">Job</span><p>Reveals what is distinctive.</p></div></div>
+<div class="jflow__step" style="--accent:#0079b8"><div class="jflow__head"><span class="jflow__num">4</span><span><span class="jflow__tag">Type 4</span><span class="jflow__ch">Guest content and reviews</span></span></div><div class="jflow__row"><span class="jflow__k">Example</span><p>Shared moments, used with permission.</p></div><div class="jflow__row"><span class="jflow__k">Job</span><p>Reduces uncertainty.</p></div></div>
+<div class="jflow__step" style="--accent:#1c4653"><div class="jflow__head"><span class="jflow__num">5</span><span><span class="jflow__tag">Type 5</span><span class="jflow__ch">Offers and packages</span></span></div><div class="jflow__row"><span class="jflow__k">Example</span><p>Seasonal dates linked to a clear page.</p></div><div class="jflow__row"><span class="jflow__k">Job</span><p>Turns interest into action.</p></div></div>
+<div class="jflow__step" style="--accent:#0079b8"><div class="jflow__head"><span class="jflow__num">6</span><span><span class="jflow__tag">Type 6</span><span class="jflow__ch">Answers and replies</span></span></div><div class="jflow__row"><span class="jflow__k">Example</span><p>Rates, facilities and location.</p></div><div class="jflow__row"><span class="jflow__k">Job</span><p>Removes reasons to delay.</p></div></div>
+<div class="jflow__panel jflow__panel--dark"><p class="jflow__big">Measure more than likes</p><p>Referral traffic, enquiries, campaign conversions and revenue where tracking allows.</p></div>
+</div>
+
 ## Measure more than engagement
 
 Likes, comments, views and follower growth help indicate whether content is attracting attention. They do not establish whether social media is contributing to room revenue.

@@ -92,6 +92,22 @@ Some providers primarily execute campaigns based on a client-supplied plan. Othe
 
 These are different levels of engagement. A business should understand whether it is purchasing execution capacity, strategic support or a combination of both.
 
+<div class="jflow-img">
+
+![Infographic titled What you buy, what drives the fee. There is no single market price. Cost follows the scope, the work involved and the responsibility you hand over. Strategy and planning: What it covers: Audience, buying process, positioning, priorities and success measures. Cost moves with: Complexity of the buying process. Content development: What it covers: Guides, case studies, landing pages and webinars. Cost moves with: Formats, research and expert input. Paid media and campaigns: What it covers: Distributing content to selected audiences. Cost moves with: Audience, competition and channels. Media spend is usually separate. Nurturing and automation: What it covers: Segmentation, email sequences, scoring and sales handover. Cost moves with: Software, data quality and system setup. Reporting and optimisation: What it covers: Engagement, lead quality, pipeline and commercial outcomes. Cost moves with: Tracking already in place. Pricing models Retainer for continuous work, project fee for a defined piece, or a setup project followed by a retainer.](/images/home/b2b-demand-generation-services-scope-and-cost.jpg)
+
+</div>
+
+<div class="jflow" role="group" aria-label="Five service areas and the factors that drive their cost">
+<p class="jflow__label">Scope and cost</p>
+<div class="jflow__step" style="--accent:#1c4653"><div class="jflow__head"><span class="jflow__num">1</span><span><span class="jflow__tag">Service 1</span><span class="jflow__ch">Strategy and planning</span></span></div><div class="jflow__row"><span class="jflow__k">What it covers</span><p>Audience, buying process, positioning, priorities and success measures.</p></div><div class="jflow__row"><span class="jflow__k">Cost moves with</span><p>Complexity of the buying process.</p></div></div>
+<div class="jflow__step" style="--accent:#0079b8"><div class="jflow__head"><span class="jflow__num">2</span><span><span class="jflow__tag">Service 2</span><span class="jflow__ch">Content development</span></span></div><div class="jflow__row"><span class="jflow__k">What it covers</span><p>Guides, case studies, landing pages and webinars.</p></div><div class="jflow__row"><span class="jflow__k">Cost moves with</span><p>Formats, research and expert input.</p></div></div>
+<div class="jflow__step" style="--accent:#1c4653"><div class="jflow__head"><span class="jflow__num">3</span><span><span class="jflow__tag">Service 3</span><span class="jflow__ch">Paid media and campaigns</span></span></div><div class="jflow__row"><span class="jflow__k">What it covers</span><p>Distributing content to selected audiences.</p></div><div class="jflow__row"><span class="jflow__k">Cost moves with</span><p>Audience, competition and channels. Media spend is usually separate.</p></div></div>
+<div class="jflow__step" style="--accent:#0079b8"><div class="jflow__head"><span class="jflow__num">4</span><span><span class="jflow__tag">Service 4</span><span class="jflow__ch">Nurturing and automation</span></span></div><div class="jflow__row"><span class="jflow__k">What it covers</span><p>Segmentation, email sequences, scoring and sales handover.</p></div><div class="jflow__row"><span class="jflow__k">Cost moves with</span><p>Software, data quality and system setup.</p></div></div>
+<div class="jflow__step" style="--accent:#1c4653"><div class="jflow__head"><span class="jflow__num">5</span><span><span class="jflow__tag">Service 5</span><span class="jflow__ch">Reporting and optimisation</span></span></div><div class="jflow__row"><span class="jflow__k">What it covers</span><p>Engagement, lead quality, pipeline and commercial outcomes.</p></div><div class="jflow__row"><span class="jflow__k">Cost moves with</span><p>Tracking already in place.</p></div></div>
+<div class="jflow__panel jflow__panel--dark"><p class="jflow__big">Pricing models</p><p>Retainer for continuous work, project fee for a defined piece, or a setup project followed by a retainer.</p></div>
+</div>
+
 ## How Should You Compare Pricing Models?
 
 B2B demand generation services are commonly structured around retainers, projects or a combination of the two.

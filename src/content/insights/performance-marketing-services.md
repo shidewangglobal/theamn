@@ -79,7 +79,7 @@ Paid search meets guests at a different moment. Someone searching for a boutique
 
 The distinction between brand and non-brand searches matters here. Someone searching for the hotel's name may already know the property and be close to booking, while someone searching for a destination and type of stay may be discovering it for the first time. Reporting these groups separately gives the hotel a clearer view of how much new demand its campaigns are capturing.
 
-Search is effective at responding to expressed demand, while social can help create awareness before that demand becomes a search. How much budget each deserves depends on the property's existing visibility, destination and growth priorities. We explore that allocation in performance marketing channels and where your budget should go.
+Search is effective at responding to expressed demand, while social can help create awareness before that demand becomes a search. How much budget each deserves depends on the property's existing visibility, destination and growth priorities. We explore that allocation in [performance marketing channels and where your budget should go](/insights/performance-marketing-channels).
 
 ## Getting more value from the interest a hotel already attracts
 

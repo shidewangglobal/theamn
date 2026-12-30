@@ -25,3 +25,6 @@ schema.json
 
 # reference frames extracted from videos
 .ref-frames/
+
+# wrangler local state
+.wrangler/

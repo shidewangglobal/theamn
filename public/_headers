@@ -1,0 +1,20 @@
+# Cloudflare static asset headers (same caching as render.yaml)
+/*
+  X-Content-Type-Options: nosniff
+
+/videos/*
+  Cache-Control: public, max-age=604800
+
+/images/*
+  Cache-Control: public, max-age=604800
+
+/assets/*
+  Cache-Control: public, max-age=604800
+
+# Plain text files need the charset spelled out
+/*.txt
+  Content-Type: text/plain; charset=utf-8
+
+# Keep the workers.dev test copy out of search engines
+https://:worker.:account.workers.dev/*
+  X-Robots-Tag: noindex
